@@ -8,90 +8,55 @@ description: "A reflection on prayer as inner alignment rather than a transactio
 
 <img src="/assets/img/philosophical_reflections_photos/23.jpeg" alt="photo for post 23" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> Is prayer a way to get what you want or a way to become who you were meant to be?
+> Is prayer a tool for securing what you want, or a discipline for becoming who you are meant to be?
 {: .prompt-tip }
 
 ## Prayer
 
-If we assume the presence of a higher intelligence as described in the *Bhagavad Gita*, then a shopping-list style of prayer begins to feel incomplete. If [Ishvara](/posts/playing-your-unique-part-in-the-grand-design/) is all-knowing and perfectly aware of what lives in the heart then why would we need to inform the Infinite of our finite needs?
+If we accept the presence of a higher intelligence as presented in the *Bhagavad Gita*, treating prayer like a shopping list quickly feels inadequate. [Ishvara](/posts/playing-your-unique-part-in-the-grand-design/) is already present in the heart of every being and fully aware of every unspoken need. Informing the Infinite about our finite preferences therefore misses the deeper purpose of the practice.
 
 ## Arjuna and Krishna
 
-In the *Bhagavad Gita*, the relationship between Krishna (the Divine) and Arjuna (the seeking soul) is not built on blind instruction but as a dialogue. Krishna already knows the larger movement of the battle, but He still allows Arjuna to ask, struggle, doubt, collapse, question, and slowly awaken. The Divine does not merely impose clarity on Arjuna. Arjuna has to become ready to receive it. In this sense, prayer is not only a request. **It is participation in a *dialogue* between the confused self and the deeper intelligence that can guide it**.
+Across the *Bhagavad Gita*, the exchange between Krishna and Arjuna unfolds as a genuine dialogue rather than one-sided command. Krishna already sees the full sweep of the battlefield, yet He gives Arjuna space to question, doubt and gradually awaken. Clarity is never forced upon Arjuna from outside. He has to become inwardly ready to receive it. Prayer works in the same way. **It is active participation in a *dialogue* between the confused self and the deeper intelligence capable of guiding it.**
 
 ## Buddhi Yoga
 
-This is where prayer can become **Buddhi Yoga**. Buddhi Yoga is the yoga of clarified intelligence. When we pray sincerely, we are bringing the restless [Manas](/posts/distinguishing-quiet-guidance-from-the-urgency-of-ego/), the emotional mind, into the presence of a higher order of intelligence.
+Through this dialogue, prayer matures into **Buddhi Yoga**, the yoga of clarified understanding. In chapter 10 of the Gita, Krishna states that He bestows Buddhi Yoga upon those who remain steadfastly devoted to Him with love. Sincere prayer brings the restless [Manas](/posts/distinguishing-quiet-guidance-from-the-urgency-of-ego/) (the emotional mind) into the steadying presence of higher discernment. A prayer may start as a simple plea for what we want. When it deepens, the request shifts.
 
-The prayer may begin as:
-
-> “Please give me what I want.”
-
-But if it deepens, it becomes:
-
-> “Help me understand what is right.”
+> "Help me recognise what is right."
 {: .prompt-tip }
 
-That is a major shift. The first prayer tries to bend reality toward desire while the second prayer tries to align desire with truth.
+That shift marks a decisive turn. The earlier plea attempts to bend reality towards personal desire, whereas the matured prayer aligns desire with truth.
 
 ## Sakama Bhakti
 
-The *Bhagavad Gita* acknowledges that people approach the Divine from different starting points.
+Chapter 7 of the *Bhagavad Gita* acknowledges that seekers turn towards the Divine from four distinct starting points. Some arrive in distress, some seek knowledge, some pursue material fulfilment and some approach through wisdom. Within the devotional tradition, worship driven chiefly by personal gain is classified as **Sakama Bhakti**, or devotion coupled with a specific agenda.
 
-> Some approach in distress. Some seek knowledge. Some seek material gain. Some seek the Divine through wisdom.
-
-When devotion is driven mainly by personal gain, we might call it **Sakama Bhakti** — devotion with desire or agenda.
-
-Here, prayer says:
-
-> “Please give me this result.”
-
-> “Please remove this discomfort.”
-
-> “Please make this person change.”
-
-> “Please make my path easier.”
-
-This kind of prayer remains centered around **Ahankara**, the ego-sense that believes a particular external result is the key to happiness.
+Prayer in this mode revolves around securing a specific result or removing discomfort. It seeks to change another person or arrange an easier road. **Ahamkara** (the ego-sense) stays at the centre, convinced that one particular external arrangement holds the key to lasting happiness.
 
 ## Nishkama Bhakti
 
-Over time, prayer can mature into **Nishkama Bhakti** — devotion without the motive of personal gain. Here, the prayer changes.
-
-It is no longer primarily:
-
-> “Give me what I want.”
-
-It becomes:
-
-> “Make me capable of receiving what is true.”
-
-It becomes:
-
-> “Let me act according to Dharma.”
-
-This is where prayer stops being a transaction and becomes transformation. The focus moves from changing the world to purifying the self that meets the world.
+With maturity, devotion deepens into **Nishkama Bhakti**, which is devotion freed from the motive of personal gain. The focus moves away from dictating outcomes towards strengthening inner readiness. Rather than demanding a specific result, the seeker asks for the capacity to receive truth and act faithfully according to Dharma. Prayer ceases to operate as a bargain and becomes an instrument of inner transformation. Attention shifts from reshaping external circumstances to purifying the self that meets them.
 
 ## Sharanagati
 
-The deeper movement of prayer is **Sharanagati** — surrender. Surrender does not mean giving up responsibility rather it means releasing the ego’s claim that it knows, controls, and owns everything.
+The deepest expression of this movement is **Sharanagati**, or wholehearted surrender. Surrender leaves human responsibility intact. What it releases is the ego's insistence that it knows, controls and owns every outcome.
 
 ## Learning
 
-Prayer is not a transaction designed to change the external world but a process designed to align the internal world. This understanding transforms prayer into a daily act of re-tuning and practicing [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/), or equanimity. Instead of asking, "Please make this happen," the prayer becomes, "Help me be the person who can handle whatever happens with grace."
+Prayer functions as an inward discipline of alignment rather than a transaction aimed at manipulating external events. Seen this way, it becomes a daily tuning fork for cultivating [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/), or equanimity. Instead of pleading for a specific outcome to occur, the mature prayer asks for the steadiness to meet whatever arrives with grace.
 
 ## Food for Thought
 
-> If you knew with certainty that the universe was already working for your highest evolution then how would your prayers change tonight?
+> If you trusted that the deeper order of life was already working for your growth, how would your prayers change tonight?
 >
-> Would you still ask for a different path or would you ask for the eyes to see the beauty of the one you are currently on?
+> Would you still ask for an easier path, or would you ask for the clarity to meet the one already before you?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 7.16, on four kinds of devotees who approach the Divine: [https://www.holy-bhagavad-gita.org/chapter/7/verse/16/](https://www.holy-bhagavad-gita.org/chapter/7/verse/16/)
-- Bhagavad Gita 10.10, on Buddhi Yoga and divine guidance given to those devoted with love: [https://www.holy-bhagavad-gita.org/chapter/10/verse/10/](https://www.holy-bhagavad-gita.org/chapter/14/)
-- Bhagavad Gita 18.61, on Ishvara dwelling in the hearts of all beings: [https://www.holy-bhagavad-gita.org/chapter/18/verse/61/](https://www.holy-bhagavad-gita.org/chapter/18/verse/61/)
-- Bhagavad Gita 18.66, on Sharanagati, surrender, and taking refuge in the Divine: [https://www.holy-bhagavad-gita.org/chapter/18/verse/66/](https://www.holy-bhagavad-gita.org/chapter/18/verse/66/)
+- [Shrimad Bhagavad Gita Sachitra English, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 7.16 on the Four Types of Devotees](https://www.holy-bhagavad-gita.org/chapter/7/verse/16/)
+- [Bhagavad Gita 10.10 on Buddhi Yoga and Divine Guidance](https://www.holy-bhagavad-gita.org/chapter/10/verse/10/)
+- [Bhagavad Gita 18.61 on Ishvara Dwelling in the Hearts of All Beings](https://www.holy-bhagavad-gita.org/chapter/18/verse/61/)
+- [Bhagavad Gita 18.66 on Sharanagati and Surrender](https://www.holy-bhagavad-gita.org/chapter/18/verse/66/)

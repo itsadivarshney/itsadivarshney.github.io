@@ -8,90 +8,52 @@ description: "A reflection on practicing action without attachment."
 
 <img src="/assets/img/philosophical_reflections_photos/17.jpeg" alt="photo for post 17" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> Can Authentic Action survive today’s attention economy?
+> Can Authentic Action survive the modern attention economy?
 {: .prompt-tip }
 
 ## The Attention Economy
 
-Today, we live in an attention economy.
+Contemporary work and public life operate inside an attention economy that indexes internal worth to external metrics. Follower counts and engagement figures now subject every creative act and public thought to rapid market valuation. The governing question shifts quietly from whether an action was sincere to whether it performed.
 
-Our internal value is increasingly indexed to external metrics:
-
-- likes
-- shares
-- comments
-- impressions
-- views
-- followers
-- professional visibility
-
-Every milestone, creative act, and public thought can be subjected to a high-speed market valuation.
-
-The question is no longer only:
-
-> “Was this action sincere?”
-
-It becomes:
-
-> “Did it perform?”
-
-This creates a deep psychological crisis. We are being conditioned to prioritize [Phala](/posts/finding-freedom-from-the-need-to-succeed/), the fruit of action over the action itself. Practicing [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) in such a landscape can feel almost paradoxical. How can one act without desire for results in a system designed to reward only the most visible outcomes?
+This shift creates a genuine psychological strain. Public platforms condition us to prioritise [Phala](/posts/finding-freedom-from-the-need-to-succeed/) (the fruit of action) over the quality of the action itself. Practising [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) inside such a system can feel paradoxical. One must ask how to act without craving specific outcomes when every incentive structure rewards only the most visible results.
 
 ## Sakama Karma
 
-The attention economy thrives by keeping us in a state of **Sakama Karma** — action driven by desire for a specific result. When we post, speak, create, or work only for the response, we hand over our inner steadiness to external systems.
+The attention economy sustains itself by keeping participants locked in **Sakama Karma**, which is action driven by desire for a particular personal reward. Posting, speaking or working solely to elicit a favourable response surrenders inner steadiness to external forces. The arbiter may be an algorithm or an audience. It may equally be a manager or a peer group. In each case the underlying bargain remains identical. We begin to assume that our efforts become real only when the world responds.
 
-- Sometimes that system is an algorithm.
-- Sometimes it is an audience.
-- Sometimes it is a manager.
-- Sometimes it is a peer group.
-
-But the basic pattern remains the same:
-
-> “I will feel real only if the world responds.”
-
-This is a subtle form of bondage. The *Bhagavad Gita* describes how contemplation of objects leads to attachment, attachment gives rise to desire, and desire can eventually disturb clarity. In the attention economy, the “object” may not be a physical object at all. It may be visibility, validation, or just the feeling of being seen.
+This bargain produces a subtle form of bondage. In chapter 2 of the *Bhagavad Gita*, contemplation of objects gives rise to attachment and attachment generates desire. When desire is thwarted, agitation follows and clouds clear judgement. Within the attention economy, the object of contemplation is rarely a physical possession. It is more often visibility, validation or the fleeting reassurance of being seen.
 
 ## Yoga-sthah Kuru Karmani
 
-The practice of *Authentic Action* today requires acting while established in Yoga. **Yoga-sthah kuru karmani** means to perform action while rooted in [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/).
+Practising *Nishkama Karma* or *Authentic Action* in a hyper-visible culture requires acting while established in Yoga. The Gita's phrase **Yoga-sthah kuru karmani** instructs the practitioner to perform duty while rooted in [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/) (steady equanimity towards success and failure). A writer fulfils Dharma through the integrity of each sentence, whereas a professional honours it through rigorous work. A student meets that same standard through sincere study and a leader through clarity and accountable service.
 
-> If you are a writer, your Dharma is the integrity of the sentence. If you are a professional, your Dharma is the quality of the work. If you are a student, your Dharma is sincere learning. If you are a leader, your Dharma is clarity, responsibility, and service to the whole.
-
-The likes, praise, recognition, or silence are secondary, these are all part of the [Field](/posts/reclaiming-your-mind-in-a-hyper-connected-world/). They may or may not arrive, but they are not the deepest reason for action.
+Praise, metrics and silence all remain secondary because they belong to the surrounding [Field](/posts/reclaiming-your-mind-in-a-hyper-connected-world/). External recognition may arrive or remain absent. Neither outcome supplies the primary reason to act.
 
 ## Lokasamgraha
 
-The *Bhagavad Gita* also gives us the concept of **Lokasamgraha** — acting for the welfare, cohesion, or upliftment of the world. This becomes especially important in the attention economy. The ego, or **Ahankara**, wants to be the center of the narrative.
+The *Bhagavad Gita* also introduces **Lokasamgraha**, meaning action undertaken for the welfare and cohesion of the wider world. This principle offers a direct counterweight to the egoic habits reinforced by digital platforms. **Ahamkara** (the ego-sense) insists on placing itself at the centre of every narrative and asks how each gesture affects personal image. Lokasamgraha shifts the frame to a cleaner standard.
 
-It asks:
-
-> “How does this make me look?”
-
-But Lokasamgraha asks:
-
-> “Does this serve something beyond me?”
+> "Does this action serve something larger than my own image?"
 {: .prompt-tip }
 
-When work is dedicated to a larger good, visible results become secondary to purity of intent.
+Dedicating work to a broader good demotes visible metrics beneath purity of intent.
 
 ## Learning
 
-One way to survive a system that demands your attention is to de-couple your identity from the reception of your work. The work is your offering to the world. Once it leaves your hands, it no longer belongs to you. It belongs to the "Field." If it goes viral, that is a property of the Field. If it is ignored, that is also a property of the Field. Neither result touches the [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) in the backseat of your chariot. We practice *Authentic Action* when we hit "submit" button and immediately turn our focus to the next righteous action, treating the ensuing praise or silence with Samatvam (equanimity). The result is visible to the world while the peace is visible only to you.
+Surviving a system built to capture attention requires decoupling personal identity from public reception. Each piece of work is an offering placed into the world. Once released, it leaves your control and enters the "Field". Viral attention is merely a property of the Field and silence is equally a property of the Field. Neither outcome touches the [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) seated quietly in the chariot. We practise *Authentic Action* when we publish or submit our work and turn directly to the next worthwhile responsibility, meeting the resulting praise or silence with Samatvam. The external outcome remains visible to everyone while the inner steadiness belongs quietly to the actor.
 
 ## Food for Thought
 
-> If the attention economy relies on your hunger for validation to function, does your practice of detachment make you a more liberated human being?
+> If the attention economy relies on your hunger for validation to function, does practising detachment make you a freer human being?
 >
-> Or does it simply make you an inefficient consumer in the eyes of the machine?
+> Or does it simply make you a less predictable consumer in the eyes of the system?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 2.47, on action without attachment to results: [https://www.holy-bhagavad-gita.org/chapter/2/verse/47/](https://www.holy-bhagavad-gita.org/chapter/2/verse/47/)
-- Bhagavad Gita 2.48, on acting while established in Yoga and maintaining equanimity: [https://www.holy-bhagavad-gita.org/chapter/2/verse/48/](https://www.holy-bhagavad-gita.org/chapter/2/verse/48/)
-- Bhagavad Gita 3.25, on Lokasamgraha and acting for the welfare of the world: [https://www.holy-bhagavad-gita.org/chapter/3/verse/25/](https://www.holy-bhagavad-gita.org/chapter/3/verse/25/)
-- Bhagavad Gita 2.62, on attachment arising from contemplation and desire arising from attachment: [https://www.holy-bhagavad-gita.org/chapter/2/verse/62/](https://www.holy-bhagavad-gita.org/chapter/2/verse/62/)
-- Bhagavad Gita 3.37, on desire arising from Rajas and becoming an obstacle to clarity: [https://www.holy-bhagavad-gita.org/chapter/3/verse/37/](https://www.holy-bhagavad-gita.org/chapter/3/verse/37/)
+- [Shrimad Bhagavad Gita Sachitra English, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 2.47 on Action Without Attachment to Results](https://www.holy-bhagavad-gita.org/chapter/2/verse/47/)
+- [Bhagavad Gita 2.48 on Acting Established in Yoga and Equanimity](https://www.holy-bhagavad-gita.org/chapter/2/verse/48/)
+- [Bhagavad Gita 3.25 on Lokasamgraha and Acting for World Welfare](https://www.holy-bhagavad-gita.org/chapter/3/verse/25/)
+- [Bhagavad Gita 2.62 on Attachment Arising from Contemplation](https://www.holy-bhagavad-gita.org/chapter/2/verse/62/)
+- [Bhagavad Gita 3.37 on Desire Arising from Rajas](https://www.holy-bhagavad-gita.org/chapter/3/verse/37/)

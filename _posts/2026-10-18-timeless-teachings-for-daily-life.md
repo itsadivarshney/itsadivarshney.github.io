@@ -6,54 +6,53 @@ tags: [the-bhagavad-gita]
 description: "Nine timeless teachings drawn from my reflections on the Bhagavad Gita."
 ---
 
-> If nobody noticed, would you still do it?
-{: .prompt-tip }
-
 ## My Nine Reflections from the Bhagavad Gita
+
+Across months of reflecting on the *Bhagavad Gita*, the same practical tension kept returning between egoic reflex and steady clarity. These nine principles distil that body of thought into a compact guide for daily conduct, linking each theme to the fuller reflection behind it.
 
 ### 1. Action
 
-> *Every action you take will carry some smoke and someone will misunderstand it.*
+> *Every action carries some smoke and someone will always misunderstand it.*
 
-> **Act consciously, remaining present as the Witness.**
+> **Act consciously while remaining present as the Witness.**
 >
-> No action is free from imperfection, just as no fire is free from smoke. If we wait for an action that nobody can criticise, we may never act at all. Examine the [fire behind the action](/posts/finding-your-true-purpose-in-the-heat-of-action/), not the smoke around it.
+> No human action stands free from imperfection, just as no fire burns without smoke. Waiting for a deed nobody can criticise guarantees paralysis. Examine the [fire behind the action](/posts/finding-your-true-purpose-in-the-heat-of-action/) rather than the smoke curling around it.
 {: .prompt-tip }
 
 ### 2. Effort
 
-> *The fruits of your work are not yours to command.*
+> *The fruits of your work are never yours to command.*
 
 > **Work with your whole heart.**
 >
-> You have a right to your action, but not to its results. Give your effort fully, then let it go. This is [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/).
+> Your claim belongs solely to the action and never to its results. Give your effort fully and then release the outcome. That discipline defines [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/).
 {: .prompt-tip }
 
 ### 3. Speech
 
-> *Speaking the truth with kindness takes more effort than staying silent or being blunt.*
+> *Speaking the truth with kindness demands more discipline than staying silent or being blunt.*
 
 > **Speak the truth gently.**
 >
-> Speech should be non-agitating, truthful, and beneficial. It is easy to tell it like it is but it is harder to make sure [the truth can actually be received](/posts/the-transformative-power-of-mindful-speech/).
+> Disciplined speech stays truthful, kind, and beneficial without causing needless agitation. Bluntness comes easily, whereas ensuring [the truth can actually be received](/posts/the-transformative-power-of-mindful-speech/) takes real care.
 {: .prompt-tip }
 
 ### 4. Boundaries
 
-> *Saying "no" may cost you approval and some will call it unkind.*
+> *Saying "no" may cost you approval and some will mistake it for unkindness.*
 
 > **Hold the boundary with an open heart.**
 >
-> A boundary set from [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/), or equanimity, is a filter and not a wall. You can refuse a behaviour while [still honouring the person](/posts/protecting-your-peace-without-closing-your-heart/).
+> A boundary grounded in [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/) works as a calm filter instead of a defensive wall. Equanimity lets you refuse a behaviour while [still honouring the person](/posts/protecting-your-peace-without-closing-your-heart/).
 {: .prompt-tip }
 
 ### 5. Path
 
-> *Your path might look less impressive than someone else's.*
+> *Your path may look less impressive than someone else's.*
 
 > **Walk your own path.**
 >
-> It is better to follow one's own Dharma imperfectly than another's perfectly. A puzzle piece that reshapes itself to look more "successful" [no longer fits](/posts/aligning-your-purpose-with-the-rhythm-of-life/).
+> Living your own *Svadharma* imperfectly serves you far better than imitating another person's perfectly. A puzzle piece reshaped to look more "successful" [no longer fits](/posts/aligning-your-purpose-with-the-rhythm-of-life/).
 {: .prompt-tip }
 
 ### 6. Change
@@ -62,35 +61,36 @@ description: "Nine timeless teachings drawn from my reflections on the Bhagavad 
 
 > **Love and build without clinging.**
 >
-> Pleasure and pain come and go like winter and summer. Enjoy the [museum of ice](/posts/finding-grace-in-an-ever-changing-world/) while accepting that it will melt and seek [stability in the Witness](/posts/finding-stability-in-the-changing-world/) rather than in the scenery.
+> Pleasure and pain arrive and depart like winter and summer. Enjoy the [museum of ice](/posts/finding-grace-in-an-ever-changing-world/) while accepting that it will melt, seeking [stability in the Witness](/posts/finding-stability-in-the-changing-world/) rather than in the passing scenery.
 {: .prompt-tip }
 
 ### 7. Service
 
-> *The people you help may never thank you and your ego may want them to.*
+> *The people you help may never thank you and your ego will quietly notice.*
 
 > **Serve as an offering.**
 >
-> Offer your actions without possessiveness. The receiver is not beneath you, they are [giving you a chance to practise humility](/posts/the-beautiful-dance-of-generosity/).
+> Offer your help without possessiveness. Service stands as an exchange between equals, training [humility](/posts/the-beautiful-dance-of-generosity/) while dissolving any claim on gratitude.
 {: .prompt-tip }
 
 ### 8. Solitude
 
-> *Silence will feel empty and your mind will grow restless when you are alone.*
+> *Silence can feel empty and an untrained mind grows restless when left alone.*
 
 > **Sit with yourself.**
 >
-> The mind can be your friend or your enemy. A friendly mind is built through [patient attention](/posts/how-a-quiet-friday-night-turns-the-mind-into-a-friend/), not constant distraction.
+> The mind becomes either a trusted friend or a restless opponent. That friendship develops through [patient attention](/posts/how-a-quiet-friday-night-turns-the-mind-into-a-friend/) when distraction falls away.
 {: .prompt-tip }
 
 ### 9. The Unseen
 
-> *The good you do today may go unseen and tomorrow it may be forgotten.*
+> *The good you do today may pass unnoticed and be forgotten tomorrow.*
 
-> **Do it for the whole, not for the audience.**
+> **Act for the common good over applause.**
 >
-> The Gita calls us to Lokasamgraha, acting for the welfare of the world. When the work is [offered to something beyond you](/posts/staying-true-to-yourself-when-everyone-is-watching/), being forgotten no longer feels like being erased.
+> The Gita points towards *Lokasamgraha*, the discipline of acting for the welfare of the world. Once work is [offered to something beyond you](/posts/staying-true-to-yourself-when-everyone-is-watching/), being forgotten ceases to feel like being erased.
 {: .prompt-tip }
 
 ## References
-- Co-written with [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
+
+- [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)

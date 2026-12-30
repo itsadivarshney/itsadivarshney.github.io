@@ -8,67 +8,59 @@ description: "A reflection on whether wisdom must always appear polite."
 
 <img src="/assets/img/philosophical_reflections_photos/24.jpeg" alt="photo for post 24" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> Does an enlightened soul always come wrapped in a polite personality?
+> Does an enlightened soul always arrive wrapped in a polite personality?
 {: .prompt-tip }
 
 ## Wisdom and Personality
 
-To explore this question, we first need to return to the distinction between [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) and [Prakriti](/posts/rising-above-the-noise-of-daily-life/). In the *Bhagavad Gita*, the *Witness Consciousness* is untouched by the movements of body and mind. *Prakriti*, on the other hand, is material nature which includes the body, the senses, the mind, the intellect, temperament, habits, emotional patterns, and personality.
+Answering this question requires returning to the distinction between [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) and [Prakriti](/posts/rising-above-the-noise-of-daily-life/). In the *Bhagavad Gita*, *Purusha* as the witnessing awareness remains untouched by the movements of body and mind. *Prakriti* denotes material nature and encompasses the body and mind along with every habitual pattern of temperament.
 
-This distinction matters as the *Witness Consciousness* is not reducible to personality. Even a person of deep wisdom must still speak through a voice, act through a body, and interact through a particular temperament. That temperament is shaped by many forces:
-- habits
-- upbringing
-- culture
-- life experience
-- Samskaras
+This distinction matters because *Witness Consciousness* cannot be reduced to personality. Even a person of deep insight still speaks through a physical voice and acts through an inherited temperament. Upbringing, culture and repeated life experience shape that temperament through **Samskaras**. These deep-seated mental impressions give a particular flavour to human expression.
 
-**Samskaras** are deep-seated mental impressions and patterns formed through repeated experience. They shape the flavor of a person’s expression.
+A sage who has realised the Infinite still operates through a human instrument conditioned by *Samskaras* formed over a lifetime. If those impressions have produced a blunt or socially discordant disposition, that outward flavour may persist even after the light of the Self is recognised. The three *Gunas* govern every movement of material nature. Even a *Sthitaprajna* (one of steady wisdom) interacts continuously with a world shaped by *Rajas* (restless activity) and *Tamas* (inertia).
 
-Even a sage who has realized the Infinite must still operate through a human instrument. That human instrument is shaped by Samskaras, which are the deep-seated mental impressions and habitual patterns formed over lifetime. If a person’s Samskaras have built a temperament that is blunt, intense, or socially discordant, that "flavor" of personality may persist even after the light of the soul is recognized. This is governed by the three Gunas (qualities of nature). Even an enlightened being, a Sthitaprajna (one of steady wisdom) is constantly interacting with a world of Rajas (passion/activity) and Tamas (inertia/darkness).
+## Difficult Does Not Mean Realised
 
-## Difficult Does Not Mean Realized Soul
+A difficult personality is never automatic evidence of spiritual depth.
 
-A “difficult personality” is not automatically a sign of depth.
+> Bluntness is distinct from truth. Intensity is distinct from clarity. Harshness is distinct from Dharma.
 
-> Bluntness is not the same as truth. Intensity is not the same as clarity. Harshness is not the same as Dharma.
-
-The *Bhagavad Gita* does not support this. [Speech](/posts/the-courage-of-honest-words/) itself is a discipline where words should be truthful, beneficial, and as far as possible, non-agitating. So if someone is constantly injuring others with speech and calling it wisdom, we should be careful. Truth does not need egoic violence to be true.
+The *Bhagavad Gita* offers no licence for casual cruelty. [Speech](/posts/the-courage-of-honest-words/) itself stands as an ethical discipline whose words should be truthful, beneficial and as non-agitating as circumstances allow. Anyone who wounds others repeatedly and calls that aggression wisdom warrants careful scepticism. Truth requires no egoic violence to stand.
 
 ## Krishna and the Battlefield
 
-Consider Krishna. To an outsider, Krishna’s counsel to Arjuna on the battlefield may appear severe. He does not simply comfort Arjuna and tell him to avoid conflict. He calls Arjuna back to Dharma. Here, Krishna’s sharpness is not cruelty. It is guidance aligned with Dharma, given in a moment where hesitation would have consequences for a much larger order. Krishna is not performing politeness. He is upholding truth.
+Consider Krishna on the battlefield of Kurukshetra. To an outside observer, his counsel to Arjuna may appear severe. He refuses to soothe Arjuna into avoiding conflict and calls him back to *Dharma*. Krishna's sharpness carries no malice. It delivers guidance aligned with *Dharma* at a moment when hesitation would endanger a wider moral order. Krishna chooses truth over performative politeness.
 
 ## Loka-sangraha
 
-*Bhagavad Gita* also gives us the idea of **Loka-sangraha** — acting for the welfare and cohesion of the world. A wise person does not act merely to preserve their own comfort or image. They act for the good of the whole. 
+The *Bhagavad Gita* also introduces **Loka-sangraha** (action undertaken for the welfare and cohesion of the world). A wise person acts for the good of the whole rather than to protect personal comfort or social image.
 
-While an enlightened person may retain a "difficult disposition," they lose the poison associated with it. They may be blunt, but they lack Dvesha (aversion or hatred). They may be demanding, but they lack Raga (selfish attachment). When the ego is removed, an intense or "difficult" personality is transformed from a source of friction into a powerful tool for Dharma (purposeful duty). A mentor’s bluntness or a teacher’s sharp intensity is no longer an act of self-assertion or a desire to belittle, instead it becomes an application of truth designed to wake others from their own Moha (delusion). The weight of their words comes from a place of deep compassion, even if the delivery lacks the sugar-coating we typically expect. In complete alignment with the Gita, we see that a truly wise person acts for Loka-sangraha (the welfare of the world), and sometimes the world requires the thunder of a storm rather than the stillness of a pond to be moved toward genuine growth.
+An enlightened being may retain an exacting disposition while shedding the poison normally attached to it. Such a person may speak bluntly without *Dvesha* (aversion) and make high demands without *Raga* (selfish attachment). Once ego falls away, an intense temperament ceases to generate friction and becomes an instrument of *Dharma*. A teacher's directness then serves to awaken others from *Moha* (delusion) rather than to assert superiority or belittle the listener. The force of those words springs from deep compassion even when the delivery lacks the cushioning most people expect. A wise actor aligned with *Loka-sangraha* recognises that genuine growth sometimes requires the thunder of a storm rather than the stillness of a pond.
 
 ## Learning
 
-The mistake we often make is confusing wisdom with agreeableness. We assume that if someone is spiritually mature then they must always be soft, soothing, and easy to be around.
+Many observers mistake agreeableness for wisdom. We quietly assume that spiritual maturity must always look soft, soothing and effortless to be around.
 
 ## The Next Question
 
-After today’s reflection, another question naturally arises:
+Today's reflection raises an immediate follow-up question.
 
-> Is it laziness to bluntly speak the harsh truth? Or should we make the effort to speak truth in a way that does not unnecessarily wound the listener?
+> Is blunt delivery of a harsh truth merely laziness? Should we make the effort to speak truthfully without unnecessarily wounding the listener?
 {: .prompt-tip }
 
-This is where the discipline of speech becomes important. More on this in the next [reflection](/posts/the-transformative-power-of-mindful-speech/).
+That tension brings the discipline of speech to the centre of the enquiry and forms the subject of the next [reflection](/posts/the-transformative-power-of-mindful-speech/).
 
 ## Food for Thought
 
-> If you met a truly wise person whose personality was deeply unpleasant to you, would you be able to recognize their wisdom?
+> If you met a genuinely wise person whose personality felt deeply unpleasant to you, would you recognise their wisdom?
 >
-> Or is your definition of truth limited to people who make you feel comfortable?
+> Has your definition of truth narrowed to people who make you feel comfortable?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 13.20, on Prakriti, Purusha, and the Gunas arising from material nature: [https://www.holy-bhagavad-gita.org/chapter/13/verse/20/](https://www.holy-bhagavad-gita.org/chapter/13/verse/20/)
-- Bhagavad Gita 2.56, on the Sthitaprajna being free from attachment, fear, and anger: [https://www.holy-bhagavad-gita.org/chapter/2/verse/56/](https://www.holy-bhagavad-gita.org/chapter/2/verse/56/)
-- Bhagavad Gita 3.25, on Loka-sangraha and acting for the welfare of the world: [https://www.holy-bhagavad-gita.org/chapter/3/verse/25/](https://www.holy-bhagavad-gita.org/chapter/3/verse/25/)
-- Bhagavad Gita 17.15, on truthful, beneficial, and non-agitating speech: [https://www.holy-bhagavad-gita.org/chapter/17/verse/15/](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)
+- [Shrimad Bhagavad Gita Sachitra English, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 13.20 on Prakriti, Purusha and the Gunas](https://www.holy-bhagavad-gita.org/chapter/13/verse/20/)
+- [Bhagavad Gita 2.56 on the Sthitaprajna](https://www.holy-bhagavad-gita.org/chapter/2/verse/56/)
+- [Bhagavad Gita 3.25 on Loka-sangraha](https://www.holy-bhagavad-gita.org/chapter/3/verse/25/)
+- [Bhagavad Gita 17.15 on Truthful and Non-Agitating Speech](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)

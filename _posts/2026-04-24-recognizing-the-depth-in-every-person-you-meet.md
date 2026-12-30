@@ -13,60 +13,54 @@ description: "A reflection on the Upanishadic idea of seeing beyond personality 
 
 ## The Infinite
 
-In the previous [reading](/posts/the-purpose-of-human-relationships/), we reflected on relationships and wholeness. But one phrase deserves a deeper pause:
+The previous [reading](/posts/the-purpose-of-human-relationships/) explored relationships through the lens of wholeness. One phrase from that reflection warrants closer attention.
 
-> “Catching a glimpse of the Infinite through the window of another person.”
+> "Catching a glimpse of the Infinite through the window of another person."
 
-What does that actually mean? To understand this, we first need to ask: what is the Infinite? From the *Upanishad*, the Infinite is not merely a very large space, it is **Brahman** — fullness, completeness, and the undivided ground of reality. It is **Purna** — whole, lacking nothing. In our daily life, however, we usually see only the finite. We see a person’s height, face, mood, profession, social status, bank account, personality, opinions, and history. A glimpse of the Infinite is the moment when the mask briefly slips.
+Understanding that phrase requires clarifying what the *Upanishads* mean by the Infinite. In Vedantic thought, the Infinite refers to **Brahman** (the undivided fullness and ground of reality) rather than a vast expanse of physical space. It is **Purna** (complete and lacking nothing). Ordinary perception usually stops at the finite surface. We register a person's face, profession, social standing and opinions alongside their shifting moods and personal history. A glimpse of the Infinite arrives in the quiet instant when that outer mask slips.
 
 ## The Two Birds
 
-To understand this, we can turn to one of the most beautiful images from the *Upanishad*: the story of the two birds.
+The *Mundaka* and *Shvetashvatara Upanishads* illustrate this distinction through the image of two inseparable birds perched on the same tree. One bird eats the fruits of the tree while the other looks on without eating.
 
-Two birds sit on the same tree. They are inseparable companions. One bird eats the fruits of the tree. The other bird does not eat, it simply watches.
+The first bird is the **Eater** (*Jiva*). It represents the embodied individual shaped by personality, desire, memory and habitual reaction. Engaged fully in the changing world, this bird savours sweet fruit and recoils from bitter fruit. It pursues what feels pleasant and flees what hurts. This bird reflects the finite self governed by preference, attachment and aversion.
 
-The first bird is the **Eater**. It represents the individual self as experienced through personality, ego, desire, memory, and reaction. This bird is fully engaged in the world. It enjoys the sweet fruit and suffers from the bitter fruit. It wants more of what feels good and wants less of what hurts. This bird reflects the finite self — the part shaped by experience, preference, attachment, and aversion.
-
-The second bird is the **Watcher**. It represents the deeper Self — **Atman**, the [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/). The Watcher is the silent awareness in which joy, sorrow, attraction, fear, desire, and memory all appear. This is the Infinite side of us.
+The second bird is the **Watcher** (*Atman*). It represents [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/), the silent awareness in which joy, sorrow and memory all appear. Advaita Vedanta recognises this unchanging awareness as non-different from *Brahman*, the infinite dimension of our being.
 
 ## Relationship as Two Eaters
 
-Most of the time, relationships happen between two Eaters. One personality meets another personality. One set of needs meets another set of needs. This is not wrong. But if love stays only at this level it becomes fragile because the fruits keep changing.
+Most human interaction takes place between two Eaters. One personality meets another personality and one set of needs negotiates with another. Nothing is inherently wrong with that exchange. Love that stays confined to the level of the Eater remains fragile because the fruits of experience never stop changing.
 
-## The Glimpse of Infinite
+## A Glimpse of the Infinite
 
-A glimpse of the Infinite happens when for a moment the Eater in the other person becomes quiet. And through their eyes, their silence, or their unguarded presence, you sense something deeper. This is why there are moments in love that feel strangely sacred. Not dramatic but still. *For example, you may look at someone you love while they are sleeping, or resting, or completely unperformed*.
+A glimpse of the Infinite opens when the Eater in another person briefly grows quiet. Through their eyes, their silence or their unguarded presence, something deeper becomes palpable. Certain quiet moments in love carry a distinctly sacred stillness. You might look at someone you love while they are asleep, resting or completely unperformed.
 
-> They are not trying to impress you. They are not being useful to you. They are not giving you anything. And yet, affection arises. Not because of what they are doing. Simply because they are.
+> They are trying neither to impress you nor to be useful. They are offering you nothing tangible. Yet deep affection rises simply because they exist.
 
-That is the glimpse.
+That quiet recognition is the glimpse.
 
 ## Purnamadah Purnamidam
 
-This brings us back to the Upanishadic mantra:
+This insight returns us to the Upanishadic invocation of wholeness.
 
-> “Purnamadah Purnamidam”
+> "Purnamadah Purnamidam"
 >
-> “That is whole; this is whole. From wholeness, wholeness comes. When wholeness is taken from wholeness, wholeness alone remains.”
+> "That is whole. This is whole. From wholeness comes wholeness. When wholeness is taken from wholeness, wholeness alone remains."
 {: .prompt-tip }
 
-This teaching reminds us that the deeper reality within another person is not something we complete. It is something we recognize. A healthy relationship does not begin with two halves trying to become one. It begins with two expressions of wholeness learning how to honor each other. Your partner is not a half who needs you to complete them and you are not a half waiting to be completed. You are each Whole at the level of the Self.
+This mantra reminds us that the deeper reality within another person requires recognition rather than completion. A sound relationship begins with two expressions of wholeness learning to honour each other. Neither partner enters the bond as a half waiting to be completed because each person is already whole at the level of the Self.
 
 ## Learning
 
-To see the Infinite in another person is to remember that beneath the changing personality, there is a deeper awareness that cannot be reduced to mood, behavior, success, failure, beauty, or usefulness. This is the highest form of love because it refuses to reduce the other person to what they provide.
+Seeing the Infinite in another person means remembering that a deeper awareness endures beneath changing moods, behaviour and outward usefulness. Love reaches its highest form when it refuses to reduce another human being to what they provide.
 
 ## Food for Thought
 
-> Have you ever looked at someone you love in a moment when they were completely unperformed and felt affection that had nothing to do with what they were doing for you?
+> Have you ever looked at someone you love in an unguarded moment and felt affection completely unrelated to what they do for you?
 >
-> What if that affection was not merely sentiment, but a glimpse of the deeper Self shining through the finite person?
+> Could that quiet affection be a glimpse of the deeper Self shining through the finite person?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- *Mundaka Upanishad* 3.1.1–2, on the two birds: one eating the fruits, the other watching without eating: [https://www.swami-krishnananda.org/mundak/mun_3-1.html](https://www.swami-krishnananda.org/mundak/mun_3-1.html)
-- *Shvetashvatara Upanishad* 4.6–7, parallel two birds teaching: [https://www.hinduwebsite.com/sveta4.asp](https://www.hinduwebsite.com/sveta4.asp)
-- *Isha Upanishad* Shanti Mantra, “Purnamadah Purnamidam,” on wholeness and completeness: [https://mantra.tips/en/mantras/om-purnamadah-purnamidam](https://mantra.tips/en/mantras/om-purnamadah-purnamidam)
+- [Mundaka Upanishad 3.1.1 and 3.1.2 on the Two Birds](https://www.swami-krishnananda.org/mundak/mun_3-1.html)

@@ -13,93 +13,57 @@ description: "A reflection on burnout and our attachment to outcomes."
 
 ## Burnout
 
-We often treat burnout as if it is simply a matter of a crowded calendar.
-
-Too many meetings.  
-Too many deadlines.  
-Too many tasks.  
-Too many people asking for something.  
-
-So we treat the soul like a battery that simply needs recharging. Rest matters, of course. But through the lens of **Karma Yoga**, the path of selfless action described in the *Bhagavad Gita*, burnout is not always caused only by too much work. Sometimes, it comes from an internal leak. That leak is our obsession with **Phala**, the fruit of action.
+Modern workplace culture treats burnout primarily as a scheduling problem driven by excessive meetings, tight deadlines and relentless requests. That diagnosis frames exhaustion as a depleted battery requiring rest. Recovery certainly matters. Through the lens of **Karma Yoga** (the path of selfless and disciplined action in the *Bhagavad Gita*), burnout often reveals an internal energy leak rather than simple overwork. That leak stems from obsessive attachment to **Phala** (the fruit of action).
 
 ## Karma Yoga
 
-**Karma Yoga** is the discipline of action performed with sincerity, duty, and dedication, but without attachment to the fruits of that action - [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/).
+**Karma Yoga** is the discipline of acting with sincerity and dedication while remaining unattached to personal outcomes, a stance earlier described as [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/). This discipline never condones shirking responsibility, neglecting quality or pretending that results carry no weight. Its purpose is to purify our relationship with work itself.
 
-It does not mean avoiding work, it does not mean becoming careless about results, and it does not mean suppressing ambition or pretending that outcomes do not matter. Instead, Karma Yoga asks us to purify our relationship with action.
-
-The question shifts from:
-
-> “What will this give me?”
-
-To:
-
-> “What is the right action for me to perform now?”
-
-The action is no longer driven by the desperate need to use the result as proof of identity, it becomes an **offering**, where the effort belongs to us but the result belongs to a wider field. This is why Karma Yoga is not passivity, it is a disciplined participation without egoic possession.
+Instead of asking what a task will yield for the ego, a Karma Yogi asks what right action the present moment requires. Work stops serving as desperate proof of personal worth and becomes a disciplined offering. Effort belongs to the actor while outcomes unfold within a wider field. Far from breeding passivity, *Karma Yoga* enables full engagement free from egoic possession.
 
 ## Phala
 
-The *Bhagavad Gita* teaches **Authentic Action** — action without attachment to results. You have a right to your action, but not to the fruits of that action. Burnout begins when we invert this. Instead of focusing on the action in front of us, we begin carrying the imagined result before it has even arrived.
+The *Bhagavad Gita* teaches *Nishkama Karma* (action performed without attachment to fruits). A practitioner holds responsibility for the quality of action while releasing claim over its results. Burnout takes hold when people invert that order and haul imagined outcomes on their shoulders long before those outcomes arrive.
 
-Will this succeed?  
-Will they appreciate me?  
-Will this promotion happen?  
-Will this effort be worth it?  
-Will this prove that I am enough?  
-
-*The body may be working in the present, but the mind is living in the future. This split creates burnout.*
+An anxious mind constantly interrogates the future. It wonders whether a project will succeed, whether colleagues will offer recognition and whether a promotion will confirm personal adequacy. While the body works in the present hour, attention lives prematurely in tomorrow. That split between physical effort and mental anticipation steadily drains vitality.
 
 ## The Anxiety of Anticipation
-
-One might ask:
 
 > How can someone be a top-tier professional without being results-oriented?
 {: .prompt-tip }
 
-The issue is not whether results matter. They do. The issue is whether our identity becomes fused with the result. From a philosophical perspective, being obsessed with results creates cognitive friction. Part of our consciousness is in the *Now* trying to perform the task. Another part is in an imagined future, worrying about whether the task will succeed. This mental split drains energy. Not only are we exhausted by the work but also by anticipation. Burnout becomes the psychological tax we pay for trying to live in a moment that has not happened yet.
+Results plainly matter in any serious endeavour. Trouble begins when personal identity fuses with those results. Fixation on outcomes introduces constant cognitive friction. One portion of attention handles the immediate task while another monitors an imagined future in fear of failure. Carrying that divided load taxes the mind far beyond the labour itself. Burnout becomes the psychological price of trying to inhabit a future moment that has not yet arrived.
 
 ## Kartrtva
 
-A more subtle cause of burnout is **Kartrtva** — the sense of doership.
+A subtler driver of burnout is **Kartrtva** (the ego's sense of sole doership, rooted in *Ahamkara*). A professional under its spell quietly concludes that every project rests exclusively on their shoulders. That assumption turns a capable contributor into an anxious self-appointed architect of the universe.
 
-This is the belief:
-
-> “I alone am the doer.”
-
-Or:
-
-> “The entire success of this project rests on me.”
-
-When we believe this, we move from being an instrument of work to imagining ourselves as the architect of the universe. The *Bhagavad Gita* reminds us that action takes place through [Prakriti](/posts/embracing-the-gift-of-now/) and the [three Gunas](/posts/moving-beyond-the-traps-of-the-ego/), the forces of nature. Our skills, education, habits, effort, timing, colleagues, circumstances, market shifts, organizational politics, and even luck all participate in the final outcome. We are responsible for our effort but we are *not* the sole owners of the result. When we claim total ownership over outcomes, we also force ourselves to carry variables we cannot control and that weight becomes unbearable.
+The *Bhagavad Gita* points out that action unfolds through [Prakriti](/posts/embracing-the-gift-of-now/) and the [three Gunas](/posts/moving-beyond-the-traps-of-the-ego/). Individual skill and effort matter, yet final outcomes also depend on timing, organisational dynamics and wider market shifts. Claiming exclusive ownership over results forces us to shoulder variables we cannot control. Eventually that artificial weight becomes unsustainable.
 
 ## Samatvam
 
-Another way to understand burnout is through [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/), equanimity in success and failure. When equanimity is absent, both achievement and disappointment become chains. If we fail, we collapse and if we succeed, we become addicted to repeating the high. Either way, we are not free.
+Burnout also reflects the loss of [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/) (equanimity in success and failure). Both triumph and disappointment become forms of bondage when equanimity is absent. Failure triggers collapse while success breeds an anxious addiction to repeating the next peak. Neither state permits genuine freedom.
 
-Think of a professional athlete, musician, surgeon, or craftsperson. When they are in a state of flow, they are not thinking about the trophy, the applause, the paycheck, or the reputation. They are absorbed in the mechanics of the action. The moment they become excessively focused on the result, the hands begin to tremble.
-
-> Burnout is a prolonged state of trembling hands where the body is trying to act but the ego is gripping the outcome too tightly.
+Consider an accomplished surgeon, musician or athlete operating in deep absorption. Their mind stays anchored in the mechanics of the craft during peak execution rather than drifting towards applause, trophies or paycheques. The moment fixation shifts towards the scoreboard, the hands begin to tremble. Burnout is a prolonged state of trembling hands where the body attempts to execute while the ego grips the outcome too tightly.
 
 ## Learning
 
-Burnout is not always a sign that we do not care. Sometimes, it is a sign that we care in a way that has become attached, anxious, and identity-driven. The *Bhagavad Gita* does not ask us to stop working. It asks us to change our relationship with work.
+Burnout seldom signals indifference. More often it exposes a mode of caring that has grown anxious, possessive and tied to identity. The *Bhagavad Gita* never asks professionals to retreat from ambitious work. It asks us to transform our relationship with that work.
 
-> “I am responsible for the quality of my action not for controlling the entire universe of consequences.”
+> "I am responsible for the quality of my action rather than for controlling the entire universe of consequences."
 {: .prompt-tip }
 
 ## Food for Thought
 
-> If you were guaranteed that no one would ever know of your work, would you still find the work worth doing today?
+> If you were guaranteed that no one would ever know of your work, would you still find it worth doing today?
 >
-> If the answer is no, is the work truly exhausting you or is it the need to be seen through the work?
+> If the answer is no, is the work itself exhausting you or is the need to be seen through the work wearing you down?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 2.47, on action without attachment to results: [https://www.holy-bhagavad-gita.org/chapter/2/verse/47/](https://www.holy-bhagavad-gita.org/chapter/2/verse/47/)
-- Bhagavad Gita 3.27, on actions being performed by the Gunas of Prakriti while ego thinks “I am the doer”: [https://www.holy-bhagavad-gita.org/chapter/3/verse/27/](https://www.holy-bhagavad-gita.org/chapter/3/verse/27/)
-- Bhagavad Gita 2.48, on Samatvam and equanimity in success and failure: [https://www.holy-bhagavad-gita.org/chapter/2/verse/48/](https://www.holy-bhagavad-gita.org/chapter/2/verse/48/)
-- Bhagavad Gita 3.19, on performing duty without attachment: [https://www.holy-bhagavad-gita.org/chapter/3/verse/19/](https://www.holy-bhagavad-gita.org/chapter/3/verse/19/)
+- [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 2.47 on Action Without Attachment to Results](https://www.holy-bhagavad-gita.org/chapter/2/verse/47/)
+- [Bhagavad Gita 3.27 on Actions Performed by the Gunas of Prakriti](https://www.holy-bhagavad-gita.org/chapter/3/verse/27/)
+- [Bhagavad Gita 2.48 on Samatvam and Equanimity in Success and Failure](https://www.holy-bhagavad-gita.org/chapter/2/verse/48/)
+- [Bhagavad Gita 3.19 on Performing Duty Without Attachment](https://www.holy-bhagavad-gita.org/chapter/3/verse/19/)

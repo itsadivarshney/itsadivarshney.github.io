@@ -11,96 +11,93 @@ description: "A reflection on why depth cannot be rushed, what small talk is rea
 > What does someone need from you before they are willing to go deeper?
 {: .prompt-tip }
 
-*Note: This post responds to feedback on an earlier piece, [How's work? Busy lah.](/posts/hows-work-busy-lah/), but it stands on its own. That piece was about what to ask. This one is about when to ask and how far to go. What we owe someone after they open up is the subject of [What We Owe After Someone Opens Up](/posts/what-we-owe-after-someone-opens-up/).*
+*This post responds to feedback on [How's work? Busy lah.](/posts/hows-work-busy-lah/) while standing on its own. That earlier piece addressed what to ask whereas this one examines when to ask and how far to go. What follows once someone opens up is the subject of [What We Owe After Someone Opens Up](/posts/what-we-owe-after-someone-opens-up/).*
 
 ## The feedback
 
-After I published a post on asking better questions, a close friend wrote to me with a thoughtful response. He understood the aim and the method. He then raised a question I had not considered.
+After I published a post on asking better questions, a close friend wrote to me with a thoughtful response. He understood the aim and the method before raising a question I had not considered.
 
-> Can this be generalized to all conversation that has the potential to go deep?
+> Can this be generalised to all conversation that has the potential to go deep?
 
-His concern came from a recent realisation. He believed that he and I are what he called **intense** people. We almost always prefer a conversation to go as deep as possible. In his observation, most people are not like this. Not everyone can move from zero to a hundred at once. He pointed to the small talk culture in the United States as an example. People there begin at zero and gradually move toward more meaningful ground. They do this through related topics and other skills that he admitted he had not yet understood.
+His concern grew out of a recent realisation. He viewed the two of us as **intense** people who almost always want a conversation to reach as deep a level as possible. Most people in his view do not move straight from zero to a hundred. He pointed to small talk culture in the United States, where people start lightly and work gradually towards more meaningful ground through related topics and social skills he admitted he had not yet fully grasped.
 
-His question deserves a careful answer, and the word he chose is a good place to begin.
+His question merits a careful answer and the label he chose is a useful place to start.
 
-I understand why he called me intense. I am not afraid of conversations that others find exposing. Given the choice, I will usually take the deeper road. Several people have told me that I come across as genuine and that they find themselves sharing more than they intended.
+I understand why he described me as intense. I rarely shy away from conversations others find exposing and I tend to choose the deeper path when given the option. Several people have told me that I come across as genuine and that they end up sharing more than they had planned.
 
-Yet intense is not quite the right word. It suggests speed or force, and neither of these is what makes a conversation go deep. People open up when they feel **safe**. What my friend noticed is a willingness to enter vulnerable ground combined with an effort to make that ground safe for the other person.
+The word intense still misses the mark. It implies speed or force when neither produces genuine depth. People open up once they feel **safe**. What my friend noticed was a willingness to enter vulnerable ground paired with a steady effort to make that ground safe for the other person.
 
-This reframes his question. Most people are not slow. They simply need evidence of safety before they move further, and each person gathers that evidence at their own pace.
+That distinction reframes his question. Most people simply need evidence of safety before going further and each person gathers that evidence at their own pace.
 
-Small talk is where much of that evidence is gathered. In my earlier post I treated it as the thing that wasted the hour. I now believe that view was incomplete.
+Small talk is where much of that assessment takes place. My earlier post treated small talk as the obstacle that wasted the hour, a view I now see as incomplete.
 
 > How's work? Busy lah.
 
-On the surface this exchange carries no information. Beneath it, both people are quietly assessing each other. Is the other person tired or guarded today? Is it safe to say more?
+On the surface that exchange carries no information. Beneath it both people are quietly reading one another, gauging whether the other person feels tired or guarded and whether saying more feels safe.
 
-The problem is not that small talk happens. The problem arises when a conversation never leaves it. Small talk is the runway that a deeper conversation needs before it can take off.
+Small talk becomes a problem only when a conversation never moves past it. In practice it serves as the runway a deeper exchange needs before take-off.
 
-In Hong Kong that runway is short. The city runs on speed and efficiency. Small talk among friends often takes the form of good-natured teasing that leads nowhere unless someone deliberately steers it elsewhere. A reflective question asks people to slow down and think. In a city built on pace, this can easily feel like a waste of time.
+In Hong Kong that runway tends to be short because the city prizes speed and efficiency. Casual banter among friends often settles into good-natured teasing that stays on the surface unless someone deliberately steers it elsewhere. A reflective question asks people to pause and think, which can easily feel like lost time in a city built around pace.
 
-The experiences that follow have shaped how I now think about his question.
+The experiences below shaped how I now answer my friend's question.
 
 ## The step back
 
-Some time ago I shared a one-on-one meal with someone I was only beginning to know. Early in the evening I asked a few personal questions. The answers were brief and hesitant. So I stepped back and asked about lighter matters from their own world, subjects they were clearly happy to discuss. Later in the evening we returned to deeper ground, and this time the conversation went there.
+Some time ago I shared a one-on-one meal with someone I was only beginning to know. Early in the evening I asked a few personal questions and received brief, hesitant replies. I stepped back and turned to lighter matters from their world that they clearly enjoyed discussing. Later in the evening we returned to deeper ground and this time the conversation opened up.
 
-In hindsight, this meal contained the skill my friend could not name. When a deeper question met resistance, I neither pushed nor gave up. I moved instead to a nearby subject that felt safe. This is what he meant by related topics. The step back was not a retreat. It was how trust was built within a single evening.
+That meal contained the exact skill my friend could not name. When a personal question met resistance, I neither pressed ahead nor abandoned the conversation. Moving instead to an adjacent subject that felt comfortable built trust within a single evening.
 
-I have come to think of people as onions. No one reaches the centre by cutting through. One is admitted a layer at a time, and the other person decides when. Some people reveal several layers in an evening. Others reveal one in a year. Most keep a few that no one ever sees.
+I have come to picture people as onions. Nobody reaches the centre by cutting straight through. Access comes a layer at a time at the other person's discretion. Some people share several layers over one dinner while others share one in a year and keep a few private indefinitely.
 
 ## When I was the onion
 
-I am not always the one making room. I have layers of my own, and others have had to wait for them too.
+I am not always the person holding space for someone else. I carry layers of my own that others have had to wait for.
 
-A while ago, I travelled with a group of close friends to a new city. We stayed together and spent our days exploring without much of a plan. During those days I found myself discussing matters I had never raised with them in Hong Kong. They were the same friends I saw regularly at home. What had changed was the setting. We were away from our routines and sharing something new. Each of us knew the others were there for us. Opening up felt natural, and the openness was mutual.
+During a trip with close friends to a new city, we stayed together and spent our days exploring without a fixed itinerary. Over those few days I found myself discussing matters I had never raised with the same friends back in Hong Kong. The setting had changed. Away from daily routines and immersed in something shared, each of us sensed that the others were genuinely present. Openness followed naturally and ran in both directions.
 
-On another occasion I was sharing a meal with a friend. For most of it we spoke about how life was going and other everyday matters. When the plates were cleared, a short silence followed. Without consciously deciding to, I began to speak about something personal. What stayed with me was his response. He began to share as well and continued for another fifteen or twenty minutes after we had finished eating. He told me things I had never heard from him before.
+On another occasion I shared a meal with a friend where we spent most of the evening on everyday updates. A brief silence settled after the plates were cleared. Without planning to, I began speaking about something personal. His response stayed with me because he opened up in turn and spoke for another fifteen or twenty minutes after dinner, sharing experiences I had never heard from him before.
 
-I had not planned that moment. I had simply gone first. I have seen this pattern many times since. When one person takes the risk of honesty, the other usually meets them there.
+I had not engineered that moment. Going first was enough. I have observed the same pattern repeatedly since: when one person takes the risk of candour, the other frequently meets them there.
 
 ## The evening I was not ready
 
-Honesty about depth has to run in both directions.
+Honesty about depth must run in both directions.
 
-There have been evenings when I met a friend while my own energy was low and did not say so. On one of them, it became clear partway through the meal that my friend was carrying something heavy. The conversation needed my full attention. I wanted to give it but had little left. Nothing went seriously wrong. Still, I left feeling I had not been as present as I would have wanted to be. Had I been honest about my state at the outset, we could have chosen a lighter evening or returned to the subject another day.
+On certain evenings I have met a friend while my own energy was depleted without saying so. During one such meal it became clear partway through that my friend was carrying something heavy and needed my full attention. I wanted to offer it yet had little left to give. Nothing went badly wrong, though I walked away wishing I had been more present. Being candid about my state at the outset would have let us choose a lighter evening or return to the subject another day.
 
-The experience taught me that openness to depth is not the same as readiness for it. If I neglect my own energy, I cannot truly be present for anyone else. Reading the room includes reading myself.
+Openness to depth differs from readiness for it. Neglecting my own energy leaves me unable to show up fully for anyone else. Reading the room has to include reading myself.
 
-It also taught me the value of stating the purpose of a meeting. Not every meal serves the same end. Some are simple catch-ups. Some offer company to someone who is lonely. Others are meant for a real conversation. My close friends already expect a one-on-one with me to be meaningful. When I plan a longer day with someone, I say so plainly. I mention that it would be good to talk about life and the stage we are each at, the challenges we face and how I might help. Saying this at the outset means no one is caught off guard when the conversation turns.
+That evening also showed me the value of stating the purpose of a meeting. Every gathering serves a different end, whether a light catch-up, quiet company for a friend or a substantive conversation. My close friends already expect a one-on-one meal with me to go beneath the surface. When I plan a longer day together I state my intent plainly, suggesting that we talk about the stage of life we are in, the challenges we face and how I might help. Naming that purpose up front keeps everyone at ease when the conversation turns serious.
 
 ## The silence in the hospital room
 
-One of the deepest conversations I have had began with nothing at all.
+One of the deepest conversations I have ever had began with no question at all.
 
-A friend of mine was in hospital. I imagined myself in his position and knew I would be grateful for someone close by throughout the day. In difficult times, the presence of a familiar person means a great deal to me. So I took my laptop and worked from his room.
+A friend was staying in hospital. Imagining myself in his place, I knew how much the steady presence of someone familiar would matter during a difficult spell. I brought my laptop and worked quietly from his room through the day.
 
-By evening the day had grown quiet. We had finished eating. I was clearing the table and checking my laptop while he rested in bed. For five or ten minutes, neither of us spoke.
+By evening the room had grown still after dinner. I was clearing the table and checking my laptop while he rested in bed. Neither of us spoke for five or ten minutes.
 
-Without any prompting, he then returned to a topic we had touched on earlier. We had agreed to revisit it someday. I had not expected it to come that day or in that room. He shared something deeply personal. He then asked me some honest questions of his own, and I answered as truthfully as I could.
+Without any prompting he returned to a subject we had touched on earlier and agreed to revisit someday. I had never expected it to surface that day in a hospital room. He shared something deeply personal and then asked me honest questions of his own, which I answered as truthfully as I could.
 
-I had not asked a single question to begin it. I was simply present and grateful to be so.
+I had asked nothing to initiate the exchange. Simply being present was enough.
 
-Every principle I had developed assumed that depth is something one builds. That evening it was something I allowed. The hospital room was quiet and private. The conversation arrived in a silence that no one rushed to fill.
+Every principle I had previously developed assumed that depth is something a person constructs. That evening it was something I allowed. The room was quiet and private, and the conversation arrived in a silence nobody rushed to fill.
 
 ## My reply
 
 Here is my answer to my friend.
 
-The approach does not generalise to every conversation. Good questions show where a conversation can go. Small talk is the runway. Safety is what allows anyone to take off.
+The approach does not generalise to every conversation. Good questions show where an exchange can travel while small talk provides the runway and safety allows anyone to take off.
 
-Different people need runways of different lengths. Some have opened up before and been hurt. Others have met enough unkind people that unexpected warmth makes them wary. A long runway is not a flaw in such a person. It reflects what their life has taught them.
+Different people require runways of different lengths. Some have opened up in the past and been hurt while others have encountered enough unkindness that sudden warmth makes them wary. A long runway simply reflects what a person's experience has taught them.
 
-The skill he has not yet named is less mysterious than it appears. When a deeper question meets resistance, step back to something nearby that feels safe. Be honest about why you are meeting and about how much you have to give that day. Be willing to go first. Sometimes, simply stay in the room and remain quiet long enough.
+The skill my friend struggled to name is more practical than mysterious. Step back to an adjacent safe topic when a deeper question meets resistance. State plainly why you are meeting and how much energy you have to offer that day. Be willing to go first and learn to stay quietly in the room long enough for someone else to choose.
 
-Making it safe does not end when the meal does. When someone opens up, they are lending me something precious. It still belongs to them. I should not pass it on to others. I should not twist it to paint a picture of them, even if we one day drift apart. Without this promise, everything above is just a set of tricks to get people talking. With it, their trust is something I have earned.
+Creating safety also extends beyond the meal itself. When someone opens up they entrust me with something that remains theirs. Passing it on to others or distorting it later if we drift apart turns every principle above into mere technique for getting people to talk. Honouring that confidence is what earns their trust.
 
-I would also question the word he used for the two of us: **intense**. We now live in different countries and our time together is limited. Before we speak, we sometimes note down a few things from our lives that we want to share. It is not a formal agenda. We do not stop at what happened. We ask what each experience taught us. Recently he walked me through a subject he had been researching in depth, and I learned more in that conversation than I had in years.
+I would also question the label he applied to the two of us as **intense**. Because we now live in different countries and share limited time, we sometimes jot down a few life updates before we speak. We go past listing events and ask what each experience taught us. Recently he walked me through a subject he had been researching closely and I learned more in that conversation than I had in years.
 
-From the outside this may look intense, but from the inside it feels **intentional**. We know our time is short, and we choose to spend it on what matters.
+From the outside that habit may look intense while from the inside it feels **intentional**. Knowing our time is brief, we choose to spend it on what matters.
 
-> Depth cannot be rushed. It can only be made safe. Ask the good question when the room is ready, step back when it is not, and sometimes just sit with someone long enough for them to choose.
+> Depth cannot be rushed and can only be made safe. Ask the right question when the room is ready, step back when it is not, and learn to sit quietly long enough for someone to choose.
 {: .prompt-tip }
-
-## References
-- Co-written with [Microsoft Copilot Chat](https://copilot.cloud.microsoft/).

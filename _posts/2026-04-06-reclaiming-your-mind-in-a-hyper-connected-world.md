@@ -8,116 +8,63 @@ description: "A reflection on the Panopticon and the Gita’s distinction betwee
 
 <img src="/assets/img/philosophical_reflections_photos/9.jpeg" alt="photo for post 9" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> Why does it sometimes feel that the more we are seen by the world, the more we are disappearing?
+> Why does being constantly seen by the world so often make us feel as though we are disappearing?
 {: .prompt-tip }
 
 ## The Panopticon
 
-To explore this, let’s look at Jeremy Bentham’s **Panopticon**. The Panopticon was a circular prison design where a single guard could observe every inmate from a central tower. The prisoners, however, could not know whether they were being watched at any particular moment. That uncertainty was the psychological brilliance of the design.
+Jeremy Bentham's **Panopticon** offers an incisive framework for this paradox. Bentham proposed a circular prison design in which a single inspector in a central tower could observe every inmate around the perimeter. Prisoners could never tell whether anyone was watching them at any particular moment. That permanent uncertainty formed the psychological brilliance of the structure.
 
-> The prisoner did not need to be watched all the time. They only needed to believe that they might be watched.
+> The prisoner never needed constant surveillance. They only needed to believe that they might be watched.
 
-Over time, the prisoner internalized the guard. They began to regulate their own behaviour, movements, and expressions according to the expected norm. In a way, they became both the inmate and the architect of their own surveillance.
+Inmates gradually internalised the unseen guard. They began regulating their own behaviour, posture and expressions to match expected norms. Each inmate effectively became both prisoner and architect of personal surveillance.
 
 ## The Digital Panopticon
 
-Today, we have built a different kind of Panopticon.
+Contemporary society has constructed a digital counterpart. Instead of circular stone walls and a single watchman, networked platforms place daily life under the continuous and collective gaze of the "Other". Nobody observes every individual without pause, yet nearly every action stays potentially visible to many.
 
-> Not circular. Not made of stone. Not guarded by a single inspector. But digital.
-
-On social media, we live under the constant and collective gaze of the “Other". We are not always being watched by one person, but we are always potentially visible to many.
-
-So we begin to curate.
-
-> We curate our achievements. We curate our aesthetics. We curate our opinions. We curate our happiness. We curate even our vulnerability.
-
-Slowly, the performance can swallow the performer. The version of ourselves that is successful, pleasing, thoughtful, attractive, intelligent, or morally correct becomes so important that we forget to ask:
+Constant visibility encourages relentless curation. People polish achievements, opinions and even displays of vulnerability for public view. Gradually the performance swallows the performer. Maintaining an outward version of ourselves that appears successful, intelligent or morally upright grows so absorbing that a foundational question disappears from sight.
 
 > Who is the one trying to be seen?
 {: .prompt-tip }
 
-The *Bhagavad Gita* addresses this existential fragmentation through the distinction between **Kshetra** and **Kshetrajna**.
+Chapter 13 of the *Bhagavad Gita* addresses this fragmentation through the distinction between **Kshetra** and **Kshetrajna**.
 
 ## Kshetra
 
-**Kshetra** means the **Field**.
-
-It refers to the object of experience — everything that can be observed.
-
-This includes:
-- body
-- ego
-- reputation
-- social identity
-- professional status
-- digital profile
-
-In modern terms, Kshetra includes the entire visible and measurable version of who we appear to be. It is everything that can be seen, judged, praised, criticized, improved, branded, or compared.
+**Kshetra** means the **Field**. In the *Bhagavad Gita* it encompasses the physical body, mental faculties and every observable object of experience. In modern life the Field covers reputation, professional status and digital profiles. Everything others can measure, judge or brand belongs to *Kshetra*.
 
 ## Kshetrajna
 
-**Kshetrajna** means the **Knower of the Field**.
+**Kshetrajna** means the **Knower of the Field**. It designates witnessing consciousness as the observing subject rather than any observed object. This silent awareness registers physical sensations, thoughts and social identity as phenomena passing through experience.
 
-This is the observing consciousness. It is the subject, not the object. It is the silent awareness that knows the body, thoughts, emotions, reputation, and social identity as things appearing in experience.
+> The Kshetrajna is neither your profile nor your reputation. It is the awareness knowing both. It stands apart from anxiety over visibility as the quiet witness noticing that anxiety arise.
 
-> The Kshetrajna is not your profile. It is the one aware of the profile. It is not your reputation. It is the one aware of the reputation. It is not your anxiety about being seen. It is the one that can observe the anxiety.
+This distinction connects directly with [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) (*Sakshi Bhava*).
 
-This connects directly with [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/).
+## Ahamkara
 
-## Ahankara
+Much modern distress comes from *mistaking the Field for the Knower*. People quietly fuse identity with reputation, online metrics, job titles and external perception. Yet every one of those elements belongs to the changeable Field and depends on shifting circumstances.
 
-Our modern suffering often comes from *mistaking the Field for the Knower*. We begin to believe:
-
-> “I am my reputation.”
-
-> “I am my likes.”
-
-> “I am my role.”
-
-> “I am my image.”
-
-> “I am how others perceive me.”
-
-But all of these belong to the Field. They are visible, changeable, and dependent on external conditions. This confusion is driven by **Ahankara** (ego).
-
-Ahankara is the “I-maker” — the psychological function that says:
-
-> “This is me.”
-
-> “This is mine.”
-
-> “This is my success.”
-
-> “This is my image.”
-
-> “This is my failure.”
-
-> “This is how I must be seen.”
-
-When we operate from Ahankara, we become fragile because our identity depends on reflection. We feel real only when someone else confirms us. We feel successful only when someone else notices us. We feel meaningful only when the digital audience responds.
-
-In that state, we are like ghosts in our own lives, waiting to become visible in someone else’s eyes.
+Vedanta traces this confusion to **Ahamkara**, the ego or "I-maker". Ahamkara claims ownership over passing conditions, turning a temporary role, triumph or setback into a rigid statement of who we are. Operating from Ahamkara creates chronic fragility because self-worth depends on external reflection. Individuals feel real only when confirmed by others, successful only when noticed and meaningful only when a digital audience responds. Living inside that cycle reduces a person to a ghost in their own life, waiting for someone else's gaze to make them visible.
 
 ## Learning
 
-The *Bhagavad Gita* guides us to stop confusing the changing field of experience with the unchanging awareness that knows it. A way out is to practice [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/).
+The *Bhagavad Gita* guides us to stop confusing the shifting field of experience with the unchanging awareness that knows it. A practical way forward lies in choosing to practise [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/). That discipline builds the habit of stepping back emotionally from the performance and returning to the vantage point of the observer.
 
-This is the disciplined habit of emotionally detaching from the performance and returning to the position of the observer. 
-
-> If you can see your anxiety about your reputation, then you are not the anxiety. You are the one observing it. If you can observe your desire for validation, then you are not the desire. You are the Knower of the desire.
+> Whenever you can see your anxiety about reputation, you stand apart from the anxiety itself. Whenever you can observe a craving for validation, you are the Knower of that craving rather than its captive.
 
 ## Food for Thought
 
-> For the next 48 hours, try performing one act of high personal significance. It could be a hard task, a genuine kindness, or a meaningful act of discipline.
+> Perform one act of genuine personal significance over the next 48 hours such as a demanding task, a quiet kindness or a meaningful act of discipline.
 >
-> Then, strictly forbid yourself from sharing it.
+> Strictly forbid yourself from sharing it with anyone.
 >
-> If nobody else sees it, does the act feel less real to you? If so, who are you truly living for: the Knower, or the Guard in the Panopticon?
+> If nobody else witnesses the act, does it feel less real to you? If so, ask whether you are truly living for the Knower or for the guard in the Panopticon.
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- University College London, Bentham Project, on Jeremy Bentham’s Panopticon: [https://www.ucl.ac.uk/laws/research/research-projects/bentham-project/about-jeremy-bentham/panopticon](https://www.ucl.ac.uk/laws/research/research-projects/bentham-project/about-jeremy-bentham/panopticon)
-- Bhagavad Gita Chapter 13, on Kshetra and Kshetrajna: [https://www.holy-bhagavad-gita.org/chapter/13/](https://www.holy-bhagavad-gita.org/chapter/13/)
+- [*Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [University College London Bentham Project on Jeremy Bentham's Panopticon](https://www.ucl.ac.uk/laws/research/research-projects/bentham-project/about-jeremy-bentham/panopticon)
+- [Bhagavad Gita Chapter 13 on Kshetra and Kshetrajna](https://www.holy-bhagavad-gita.org/chapter/13/)

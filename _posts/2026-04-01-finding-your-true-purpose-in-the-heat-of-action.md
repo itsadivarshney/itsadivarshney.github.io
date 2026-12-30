@@ -8,55 +8,43 @@ description: "A reflection on intention and acting according to the highest trut
 
 <img src="/assets/img/philosophical_reflections_photos/4.jpeg" alt="photo for post 4" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> If everyone has their own “truth” or version of what is “right,” how can any action be truly righteous?
+> If everyone holds a personal version of truth or rightness, how can any action remain genuinely righteous?
 {: .prompt-tip }
 
 ## Action and Smoke
 
-I’ve been reflecting on a powerful analogy from the *Bhagavad Gita*:
+I have been reflecting on an enduring analogy from Chapter 18 of the *Bhagavad Gita*.
 
-> Every action is like a fire, and every fire has smoke.
+> Every undertaking carries imperfection, just as every fire is accompanied by smoke.
 
-No action is completely free from imperfection. Every choice we make can be misunderstood, resisted, or seen differently by someone else. Even when the intention is sincere there may still be some “smoke.”
-- Being honest might cause temporary pain.
-- Setting a boundary might look like being “mean” to someone else.
-- Choosing one duty may mean disappointing another expectation.
-- Speaking up may create discomfort.
-- Staying silent may also create consequences.
+No human action stands completely free from flaw. Every decision can be misunderstood, resisted or judged differently by another observer. Sincere intent still leaves room for "smoke". Candour may inflict temporary pain and setting a firm boundary can look unkind to someone else. Fulfilling one obligation often disappoints a competing expectation, while remaining silent produces consequences of its own.
 
-The *Bhagavad Gita* reminds us *not to be paralyzed by the smoke*. If we wait for an action that has no possible flaw, no possible consequence, and no possibility of being misunderstood, we may never act at all.
+The *Bhagavad Gita* counsels against becoming *paralysed by the smoke*. Waiting for a course of action free of imperfections, fallout or misunderstanding guarantees perpetual hesitation.
 
 ## Fire (Intention)
 
-Instead of obsessing over whether an action will look perfect to everyone, the *Bhagavad Gita* asks us to examine the fire behind the action.
+Rather than fixating on whether a decision looks flawless to every observer, the *Bhagavad Gita* directs attention towards the fire behind the deed. Examining intention asks whether I act from clarity and sincerity or from ego, fear and a wish to appear right.
 
-What is intention? 
-- Am I acting from clarity, duty, and sincerity? OR
-- Am I acting from ego, fear, comfort, or the desire to be seen as right?
-
-This is where [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) becomes important. It allows us to step back and observe whether our ego has quietly hijacked the wheel.
+This enquiry is where [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) (*Sakshi Bhava*) proves indispensable. Stepping back into detached observation exposes whether *Ahamkara* (ego) has quietly seized control of the motive.
 
 ## Svadharma
 
-**Svadharma** means acting according to one’s own duty, nature, and highest understanding of truth. This does not mean doing whatever we feel like doing. It means acting according to the highest truth we are capable of seeing in that moment.
+**Svadharma** means acting in harmony with one's own nature (*svabhava*), station and highest grasp of truth. It differs sharply from acting on impulse or personal whim. It demands fidelity to the clearest ethical understanding we can see in that moment.
 
 ## Learning
 
-A “perfect action” is not one that receives universal approval. A perfect action is one where we act according to our duty, give our sincere effort, and then release attachment to the outcome. This is where [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) connects with **Svadharma**. We act because the action is aligned with what we understand to be right.
+Right action is measured by alignment with duty rather than universal approval. The discipline of *Nishkama Karma* (action performed without clinging to results) asks us to honour our responsibility, offer sincere effort and release attachment to outcomes. Here [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) meets **Svadharma**. We act because the deed aligns with what we recognise as right.
 
-The *Bhagavad Gita* teaches us that we are responsible for acting according to the highest truth we can see, while using **Witness Consciousness** to ensure that the action is not being driven by ego.
-
-We cannot fully control how others interpret our actions but we can examine the intention behind them.
+The *Bhagavad Gita* holds us accountable for acting according to the highest truth we perceive while relying on **Witness Consciousness** to keep ego out of the motive. We cannot govern how others interpret our choices, yet we remain fully responsible for the intention driving them.
 
 ## Food for Thought
 
-> If you knew that no matter what you chose, someone would misunderstand or disagree, how would that change your decision-making?
+> If you knew that someone would misunderstand or disagree with any choice you made, how would that change your decision-making?
 >
-> Would you still do the “right” thing if the “smoke” was guaranteed?
+> Would you still perform the right action if the "smoke" were guaranteed?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 18.48, on all actions being covered by some imperfection, as fire is covered by smoke: [https://www.holy-bhagavad-gita.org/chapter/18/verse/48/](https://www.holy-bhagavad-gita.org/chapter/18/verse/48/)
+- [*Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 18.48 on Imperfection in Action](https://www.holy-bhagavad-gita.org/chapter/18/verse/48/)

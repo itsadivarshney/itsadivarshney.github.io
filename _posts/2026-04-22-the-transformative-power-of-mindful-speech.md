@@ -8,53 +8,44 @@ description: "A reflection on whether radical honesty is spiritual courage or si
 
 <img src="/assets/img/philosophical_reflections_photos/25.jpeg" alt="photo for post 25" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> Is “radical honesty” or being “brutally truthful” a spiritual shortcut?
+> Is "radical honesty" or "brutal truthfulness" a spiritual shortcut?
 {: .prompt-tip }
 
 ## Vachas Tapas
 
-The *Bhagavad Gita* gives us the idea of **Vachas Tapas**, or the austerity of speech. For [speech](/posts/the-courage-of-honest-words/) to be considered as a disciplined, spiritual act, it must be: non-agitating, truthful, and beneficial.
+The *Bhagavad Gita* defines **Vachas Tapas** (also known as *Vak-tapas*) as the austerity of speech. Chapter 17 sets clear standards for disciplined [speech](/posts/the-courage-of-honest-words/). Words must cause no agitation (*anudvega-karam*), remain truthful (*satyam*), stay agreeable (*priyam*) and serve a genuine good (*hitam*).
 
 ## Brutal Truth
 
-If we speak a truth that is factually accurate but deliver it in a way that causes unnecessary agitation, we may have failed the austerity of speech. Why? 
-
-Because the purpose of Dharmic communication is not simply to dump data into another person’s lap. The purpose is to support clarity, growth, and alignment. If our bluntness causes the other person to shut down, become defensive, or collapse into despair, then we may not have delivered truth. We may have only struck them with it. The truth may have been lost in the violence of the delivery.
+Speaking a factually accurate statement in a manner that inflicts unnecessary agitation fails the standard of *Vachas Tapas*. Dharmic communication exists to support clarity, growth and alignment rather than to dump raw information into another person's lap. When bluntness drives a listener into defensiveness or despair, the speaker has struck them with a fact instead of communicating truth. The violence of the delivery eclipses the substance of the message.
 
 ## The Ego Behind Bluntness
 
-We should pause and examine the Gunas (qualities of nature) behind the desire to be blunt. If you find yourself saying, *"I’m just a blunt person, I don't care how they feel,"* that indifference is often a sign of Rajas (passion/ego) or Tamas (inertia/insensitivity). Rajasic speech is often driven by a subtle desire to feel powerful or superior through hard truths.
+Any impulse towards bluntness merits examination through the three *Gunas* (the fundamental qualities of material nature). Declaring "I am just a blunt person and I do not care how they feel" usually signals *Rajas* (restless ego) or *Tamas* (dull insensitivity). Rajasic speech seeks honour, dominance or the quiet gratification of feeling superior through hard truths. Verse 17.19 of the *Gita* describes Tamasic austerity as an act born of obstinate delusion that inflicts harm on oneself or others.
 
-## The Labor of Austerity
+## The Labour of Austerity
 
-True speech requires effort. It is hard to be truthful and compassionate at the same time.
+Disciplined speech demands real effort because truth and compassion are difficult to hold together. Claiming "I simply tell it like it is" costs nothing. Asking how to speak a hard truth so that it can actually be heard requires genuine restraint.
 
-It is easy to say:
-
-> “I just tell it like it is.”
-
-It is harder to ask:
-
-> “How can I speak this truth in a way that gives it the best chance of being received?”
+> "How can I speak this truth in a way that gives it the best chance of being received?"
 {: .prompt-tip }
 
-Austerity of speech requires restraint, intelligence, and care. It asks us to purify not only what we say, but why and how we say it.
+Austerity of speech calls for restraint, discernment and care. It asks speakers to purify the content of their words alongside their motive and their manner of delivery.
 
 ## Learning
 
-The *Bhagavad Gita* suggests that the manner in which we speak is a reflection of our own internal state. If you truly see the Divine Self in the other person then you cannot be indifferent to their feelings. In short, the nicer way isn't about sugar-coating rather it’s about ensuring the medicine of truth actually reaches the patient’s heart instead of being spat out because it was too bitter to swallow.
+The *Bhagavad Gita* treats the manner of our speech as a mirror of our inner state. Anyone who genuinely sees the Divine Self in another person cannot remain indifferent to that person's suffering. Speaking with care avoids sugar-coating while ensuring that the medicine of truth reaches the heart instead of being rejected for its bitterness.
 
 ## Food for Thought
 
-> When you claim you “do not care” if the truth is harsh, is that a sign of your commitment to truth?
+> When you insist that you "do not care" whether a truth sounds harsh, is that a mark of devotion to truth?
 >
-> Or is it a convenient excuse to avoid the difficult emotional labor of empathy?
+> Could it instead be a convenient excuse to avoid the demanding emotional labour of empathy?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 17.15, on Vachas Tapas, the austerity of speech: [https://www.holy-bhagavad-gita.org/chapter/17/verse/15/](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)
-- Bhagavad Gita 17.18, on Rajasic austerity performed for honor, respect, recognition, or display: [https://www.holy-bhagavad-gita.org/chapter/17/verse/18/](https://www.holy-bhagavad-gita.org/chapter/17/verse/18/)
-- Bhagavad Gita 17.19, on Tamasic austerity rooted in delusion, self-harm, or harm toward others: [https://vivekavani.com/b17v19/](https://vivekavani.com/b17v19/)
+- [Shrimad Bhagavad Gita Sachitra English, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 17.15 on Vachas Tapas](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)
+- [Bhagavad Gita 17.18 on Rajasic Austerity](https://www.holy-bhagavad-gita.org/chapter/17/verse/18/)
+- [Bhagavad Gita 17.19 on Tamasic Austerity](https://www.holy-bhagavad-gita.org/chapter/17/verse/19/)

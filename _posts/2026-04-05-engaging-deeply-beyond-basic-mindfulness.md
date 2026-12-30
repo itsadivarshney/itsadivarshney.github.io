@@ -8,97 +8,61 @@ description: "A reflection on how Svadharma helps guide right action."
 
 <img src="/assets/img/philosophical_reflections_photos/8.jpeg" alt="photo for post 8" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> If being present helps us see clearly, then what tells us where to go?
+> If being present helps us see clearly, what tells us where to go?
 {: .prompt-tip }
 
 ## Present
 
-In modern mindfulness circles, we are often told that “being in the present” is the ultimate spiritual goal. But from a philosophical perspective, presence by itself is ethically neutral. You can be completely present and still make a serious moral error. Presence is the lens through which we see the world. But it is not always the map that tells us where to go.
+Contemporary mindfulness circles often portray "being in the present" as the highest spiritual objective. Viewed philosophically, presence on its own remains ethically neutral. Someone can remain wholly attentive and composed while committing a serious moral error. Presence functions as a clear lens on reality rather than a map indicating direction.
 
-A person can be calm, focused, and aware, yet still choose an action that is not aligned with truth, responsibility, or the needs of the moment.
-
-So the question becomes:
+A person can stay calm, focused and observant yet still choose an action misaligned with truth, responsibility or the demands of the moment. That limitation raises a direct practical question.
 
 > Once I am present, what should I do?
 {: .prompt-tip }
 
 ## Dharma and Svadharma
 
-To find that map, the *Bhagavad Gita* introduces us to the idea of **Svadharma**.
+To supply that map, the *Bhagavad Gita* introduces **Svadharma** alongside universal [Dharma](/posts/cultivating-calm-when-the-pressure-is-on/). Universal Dharma (*sadharana dharma*) encompasses ethical imperatives binding on everyone regardless of social standing or stage of life, including *satya* (truth), *ahimsa* (non-violence) and *asteya* (non-stealing). **Svadharma** joins **sva** (one's own) with **dharma** (duty) to express one's personal and localised responsibility.
 
-[Dharma](/posts/cultivating-calm-when-the-pressure-is-on/) refers to the universal moral imperatives that apply to everyone regardless of their social standing or stage of life. They include virtues such as satya (truth), ahimsa (non-violence), and asteya (non-stealing). 
+> For a student, Svadharma means learning sincerely. For a parent, it means nurturing and guiding. For a leader, it means protecting the collective. For a friend, it means listening honestly. For a professional, it means acting with competence and responsibility.
 
-**Svadharma** comes from:
-- **sva**: one’s own
-- **dharma**: duty
-So, **Svadharma** means one’s own Dharma.
+Right action rarely follows a generic formula. It depends on who we are, where we stand and what the moment requires. Examining Svadharma calls for attention to both innate nature and situational role.
 
-It is the localized and personal expression of Dharma.
-> For a student, Svadharma may be to learn sincerely. For a parent, it may be to nurture and guide. For a leader, it may be to protect the collective. For a friend, it may be to listen honestly. For a professional, it may be to act with competence and responsibility.
+### Nature
 
-Svadharma reminds us that right action is not always generic. It depends on who we are, where we stand, and what the moment requires from us.
-
-To better understand Svadharma, let's look at it from two dimensions:
-- Nature
-- Role and Position
-
-### Dimension 1: Nature
-
-The first dimension of Svadharma is our nature.
-
-The *Bhagavad Gita* teaches that it is better to perform one’s own Dharma imperfectly than to perform another person’s Dharma perfectly. It asks us to stop imitating someone else’s version of “goodness” and instead ask:
+The first dimension rests on personal nature (*svabhava*). In Chapters 3 and 18, the *Bhagavad Gita* teaches that performing one's own Dharma imperfectly surpasses performing another person's Dharma flawlessly. It urges us to stop imitating borrowed models of goodness and ask a sharper question.
 
 > What is mine to do?
 {: .prompt-tip }
 
-Are we acting from our own nature, or are we performing a version of goodness that society expects from us?
+Honest reflection asks whether our conduct flows from genuine constitution or from a version of virtue performed to satisfy social expectation. A surgeon serves poorly by acting like a soldier, just as a leader abdicates responsibility by standing back like a bystander. Teachers lose integrity when they chase applause like performers and parents falter when they retreat into distant observation. Abandoning our own nature to copy another path creates quiet misalignment. The performance may impress observers from the outside while remaining untrue within.
 
-- A surgeon should not try to act like a soldier.
-- A leader should not act like a bystander.
-- A teacher should not act like a performer.
-- A parent should not act like a distant observer.
+### Role and Position
 
-When we abandon our own nature and imitate another person’s path, something becomes misaligned. The action may look impressive from the outside, but inwardly it may not be true.
+The second dimension centres on role and position. Human beings never operate as abstract figures outside concrete relationships. Every day places us inside distinct duties as parents, friends or leaders and as children, students or professionals. The same behaviour can prove fitting in one role and irresponsible in another.
 
-### Dimension 2: Role and Position
-
-The second dimension of Svadharma is role and position.
-
-We are never just abstract human beings floating outside context. At any given moment, we may be:
-
-- a parent
-- a child
-- a friend
-- a professional
-- a leader
-- a student
-
-Each role carries a different responsibility. The same action may be appropriate in one role and inappropriate in another.
-
-For example, a leader’s Dharma in a crisis may require speaking a difficult truth to protect the collective. If that leader chooses “kindness” only because they want to feel peaceful, liked, or non-confrontational, then they may not actually be acting from Dharma. They may be protecting their own comfort.
+During a crisis, a leader's Dharma may demand voicing a difficult truth to protect the collective. Choosing surface "kindness" solely to stay liked, peaceful or non-confrontational abandons Dharma in favour of personal comfort.
 
 ## Learning
 
-Presence shows us what is happening and Svadharma shows us what the moment requires. True authenticity is not merely the expression of our feelings.
+Presence reveals what is unfolding while Svadharma clarifies what the moment requires. Genuine authenticity reaches far beyond expressing personal feelings. Faced with a demanding choice, Svadharma sets an exacting standard.
 
-When faced with a difficult choice, Svadharma asks:
-
-> Given my specific nature and my current position in this relationship, organization, or situation, what action is required to uphold the integrity of the whole?
+> Given my specific nature and current position in this relationship, organisation or situation, what action is required to uphold the integrity of the whole?
 {: .prompt-tip }
 
-That question is not always comfortable. Sometimes doing the right thing feels heavy because it conflicts with the ego. But it may also feel light because it aligns with truth.
+That question rarely feels comfortable. Doing the right thing often feels heavy because it confronts the ego, yet it carries a quiet lightness once conduct aligns with truth.
 
 ## Food for Thought
 
-> Think of a difficult decision you are facing.
+> Think of a difficult decision facing you right now.
 >
-> If you removed your desire to be liked, comfortable, or seen as good, and looked only at your nature and your position, does the right move become clearer?
+> If you set aside the desire to feel liked, comfortable or virtuous and looked solely at your nature and position, would the right move grow clearer?
 >
-> Is it possible that doing the right thing feels heavy because it challenges your ego, but light because it aligns with your truth?
+> Could doing the right thing feel heavy because it challenges your ego while feeling light because it aligns with your truth?
 {: .prompt-tip }
 
 ## References
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 3.35, on performing one’s own Dharma rather than another’s: [https://www.holy-bhagavad-gita.org/chapter/3/verse/35/](https://www.holy-bhagavad-gita.org/chapter/3/verse/35/)
-- Bhagavad Gita 18.47, on duty according to one’s nature: [https://www.holy-bhagavad-gita.org/chapter/18/verse/47/](https://www.holy-bhagavad-gita.org/chapter/18/verse/47/)
+
+- [*Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 3.35 on Performing One's Own Dharma](https://www.holy-bhagavad-gita.org/chapter/3/verse/35/)
+- [Bhagavad Gita 18.47 on Duty According to One's Nature](https://www.holy-bhagavad-gita.org/chapter/18/verse/47/)

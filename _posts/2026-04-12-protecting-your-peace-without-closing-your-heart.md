@@ -13,112 +13,72 @@ description: "A reflection on setting boundaries without closing the heart."
 
 ## Boundaries as Filters
 
-In our lives, we often treat boundaries as binary. Either we are open and therefore defenseless or we are closed and therefore strong. The *Bhagavad Gita* suggests a different possibility of a boundary as a [filter](/posts/how-setting-boundaries-is-an-act-of-love/) rather than a wall. Most hearts do not close because boundaries are wrong. They close because boundaries are often set from anger, fear, or aversion. 
+People routinely treat boundaries as a stark binary. They assume that staying open leaves them defenceless while protecting themselves requires emotional closure. The *Bhagavad Gita* points to a subtler discipline in which a boundary acts as a [filter](/posts/how-setting-boundaries-is-an-act-of-love/) rather than a fortress wall. Hearts seldom harden because limits are inherently harsh. They harden because limits are usually imposed from anger, fear or aversion.
 
 ## Buddhi
 
-When a boundary arises from [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/), or equanimity, it becomes a calm commitment to truth. To set a boundary without closing your heart is to say: 
+A boundary rooted in [Samatvam](/posts/how-setting-boundaries-is-an-act-of-love/) (equanimity) reflects a calm commitment to truth. In practice it expresses a clear stance. One can honour the humanity of another person while declining to participate in harmful behaviour.
 
-> "I love the soul within you but I will not participate in what your current behavior is asking for."
-
-In the Vedic tradition, this intelligence is called **Buddhi** — the higher faculty of discernment. When Buddhi is clear, it can separate the person from the pattern, it can separate compassion from compliance, and it can separate love from emotional dependency. This is what allows us to practice **non-attachment**. It allows us to say **No** to a harmful demand while still wishing for the other person’s growth. You aren't building a brick wall that blocks the sun rather you are installing a high-quality glass window. You can see the other, you can feel for the other, but you do not allow their weather to ruin your interior climate.
+Vedanta calls this discerning intelligence **Buddhi**. Clear *Buddhi* distinguishes the person from the recurring pattern and separates genuine compassion from anxious compliance. It also keeps love distinct from emotional dependency. That clarity enables **non-attachment** (*Vairagya*), making it possible to refuse an unreasonable demand while still wishing the other person well. Picture a clear glass window rather than a brick wall that shuts out the sun. Through that pane we can see another person and feel genuine goodwill without letting their storm ruin our interior climate.
 
 ## Love and Access
 
-In relationships, we often feel that if we love someone then we must allow them total access to our emotional reserves. However, access is not the same as love just as availability is not the same as compassion. A boundary should be an act of service to the truth of the relationship not a tool to manipulate the other person.
-
-> You can say *No* to a behavior while remaining *Yes* to the person’s humanity. You can reject a pattern without rejecting the soul. You can refuse participation without becoming cruel.
+Close relationships often carry an unspoken belief that genuine love grants unlimited access to our emotional reserves. Yet access differs fundamentally from love and constant availability differs from compassion. A principled boundary serves the health of the relationship instead of operating as an instrument to control someone else. Refusing destructive behaviour leaves room to affirm the other person's dignity. One can reject an unhealthy pattern while remaining completely free of cruelty.
 
 ## The Mirror
 
-When we refuse to set a boundary, we may become complicit in the continuation of harm. Sometimes by omission, sometimes by enabling, and sometimes by calling our fear as kindness. By saying “No,” we may provide the other person with a mirror.
+Avoiding necessary limits can turn a well-meaning person into an accomplice in ongoing harm. Complicity takes quiet forms such as enabling destructive habits or disguising fear as kindness. A calm refusal offers the other person an honest mirror.
 
-A mirror simply reflects. It allows the other person to see the consequence of their pattern. Whether they accept that mirror is not under our control. That is where [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) becomes important. Our duty is to act with clarity and the result belongs to a larger field.
+Mirrors merely reflect reality so the other party can see the natural consequence of a pattern. Whether they heed that reflection lies outside our jurisdiction. Here [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) (*Nishkama Karma*) provides the anchor. Our responsibility ends with acting clearly while the outcome belongs to a wider field.
 
 ## The Why and How of Boundary Setting
 
 ### The Why of Boundary Setting
 
-Why set a boundary at all? Some people avoid boundaries because they fear they are betraying love. Others set boundaries from frustration and call it honesty. Both attitudes miss the *Bhagavad Gita’s* deeper question:
+People avoid limits when they equate firmness with a betrayal of love. Others erect rigid barriers out of frustration and mistake reactivity for honesty. Both postures overlook the central ethical enquiry of the *Bhagavad Gita*.
 
 > What is the moral and spiritual purpose of my action?
 {: .prompt-tip }
 
-When a boundary is avoided out of fear, we may unintentionally participate in the erosion of our own integrity. We may become compliant in patterns we know are harmful. This compliance does not always look like cruelty.
+Avoiding boundaries out of fear quietly erodes personal integrity and makes us complicit in patterns we recognise as damaging. That compliance rarely looks harsh on the surface. It often masquerades as politeness, excessive patience or "being the bigger person". Whenever quiet agreement sustains disorder, it departs from [Dharma](/posts/cultivating-calm-when-the-pressure-is-on/).
 
-> Sometimes, it looks like politeness. Sometimes, it looks like patience. Sometimes, it looks like “being the bigger person.” But if it quietly agrees with disorder, it is not [Dharma](/posts/cultivating-calm-when-the-pressure-is-on/).
-
-Consider the difference, A reactive boundary says:
-
-> “Because you hurt me, I will regain control.”
-
-A Dharmic boundary says:
-
-> “Because I love truth, I will define limits that protect the relationship from harm.”
-
-Buddhi can choose an action that is proportionate, non-cruel, and spiritually coherent. This is why boundaries can be compassion in disguise. You set limits to keep the mind from poisoning itself.
+The distinction turns on motive. A reactive boundary seeks to regain control after feeling hurt. A *Dharmic* boundary sets proportionate limits out of commitment to truth so the relationship stays protected from harm. Guided by *Buddhi*, a person chooses a proportionate response free of malice. Clear limits often function as compassion in disguise because they prevent resentment from poisoning the mind.
 
 ### The How of Boundary Setting
 
-How do I set a boundary? We often measure love by accessibility. We think:
-
-> “If I truly care, I should be available, patient, and understanding all the time.”
-
-Slowly, the heart begins to confuse openness with unawareness. Eventually, boundaries become necessary. Once the thought of boundary-setting arises, we can pause and locate the impulse behind it.
-
-- Is it coming from anger?
-- Is it coming from fear?
-- Is it coming from clarity?
-
-Then we can practice three steps.
+How do I set a boundary cleanly? People often equate love with constant accessibility and assume that genuine care requires endless patience at every hour. Over time the heart confuses openness with a lack of discernment. When the need for a boundary surfaces, pause first to inspect the motive behind it. Check whether the impulse springs from anger, fear or lucid clarity. Three practical steps follow from that pause.
 
 #### 1. Separate the Demand From the Person
 
-A boundary is about behavior and limits. It is not about proving the other person wrong. There is a difference between saying:
-
-> “I cannot continue this conversation when I am spoken to disrespectfully.”
-
-And saying:
-
-> “You are disrespectful.”
-
-The first is Dharmic clarity. The second may become an attack on identity. A clear boundary names the behavior without condemning the whole person.
+A sound boundary addresses specific behaviour rather than attacking character. Saying that a conversation cannot continue amid disrespectful language establishes *Dharmic* clarity. Labelling the other person as inherently disrespectful escalates into an attack on identity. Clear limits name the conduct without condemning the human being.
 
 #### 2. Speak the Truth Calmly
 
-The *Bhagavad Gita* teaches **Samatvam**, or equanimity, not as emotional numbness but as steadiness in action. When we speak with heat, we can accidentally turn the boundary into a weapon. The truth may be valid but the delivery may carry aggression. This is why speech itself requires discipline and should not be spoken merely to agitate.
+The *Bhagavad Gita* presents **Samatvam** as steadiness in action rather than emotional numbness. Speaking in anger can turn an otherwise valid boundary into a weapon because heat corrupts the delivery. Verse 17.15 sets out the discipline of speech, calling for words that are truthful, beneficial and free from needless agitation.
 
 #### 3. Release the Outcome
 
-Your duty is to act from steadiness. The other person’s response is not under your command. They may understand, they may resist, they may become defensive, they may accuse you of changing, or they may need time.
-
-This is where **Authentic Action** becomes practical. You can set a boundary responsibly without trying to control another soul’s transformation. It allows your heart to stay open to the other person’s humanity while your mind sets clear terms for the interaction.
+Duty rests in acting from steadiness while another person's reaction remains outside our command. They may understand immediately or resist defensively. They may accuse us of changing or simply require time to reflect. *Authentic Action* makes this composure workable. We set clear terms for the interaction while leaving another person's inner transformation in their own hands. That posture keeps the heart open to their humanity while the mind maintains firm standards.
 
 ## Learning
 
-The real spiritual task is not to choose between openness and closure. It is to recognize that you are not the emotional aftermath of the boundary.
-
-- You are not the guilt that arrives after saying “No.”
-- You are not the fear that someone may misunderstand you.
-- You are not the discomfort of being less available than before.
-- You are the awareness in which all of that is seen.
+Mature discernment moves past the false choice between total openness and cold withdrawal. It asks us to recognise that we remain distinct from the emotional aftermath of saying "No". Guilt after holding a limit, fear of being misunderstood and discomfort over reduced availability are passing mental states. True identity rests in the quiet awareness that observes all of them without collapsing.
 
 ## Food for Thought
 
-> When you set a boundary, what exactly dies?
+> When you set a boundary, what actually dies?
 >
-> Does love die or does the compulsion to be endlessly accessible die?
+> Does love die or does the compulsion to stay endlessly accessible die?
 >
-> Does the heart close or does the heart stop endorsing harmful patterns?
+> Does the heart close or does it simply stop endorsing harmful patterns?
 >
 > Do you stop caring or do you stop participating in what damages both sides?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 2.48, on Samatvam and equanimity in action: [https://www.holy-bhagavad-gita.org/chapter/2/verse/48/](https://www.holy-bhagavad-gita.org/chapter/2/verse/48/)
-- Bhagavad Gita 2.41, on resolute Buddhi and one-pointed discernment: [https://www.holy-bhagavad-gita.org/chapter/2/verse/41/](https://www.holy-bhagavad-gita.org/chapter/2/verse/41/)
-- Bhagavad Gita 3.19, on acting without attachment as a matter of duty: [https://www.holy-bhagavad-gita.org/chapter/3/verse/19/](https://www.holy-bhagavad-gita.org/chapter/3/verse/19/)
-- Bhagavad Gita 17.15, on truthful, beneficial, and non-agitating speech: [https://www.holy-bhagavad-gita.org/chapter/17/verse/15/](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)
+- [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 2.48 on Samatvam and Equanimity in Action](https://www.holy-bhagavad-gita.org/chapter/2/verse/48/)
+- [Bhagavad Gita 2.41 on Resolute Buddhi and One-Pointed Discernment](https://www.holy-bhagavad-gita.org/chapter/2/verse/41/)
+- [Bhagavad Gita 3.19 on Acting Without Attachment as Duty](https://www.holy-bhagavad-gita.org/chapter/3/verse/19/)
+- [Bhagavad Gita 17.15 on Truthful, Beneficial and Non-Agitating Speech](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)

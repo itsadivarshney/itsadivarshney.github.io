@@ -13,91 +13,49 @@ description: "A reflection on why suffering often begins when we mistake the tem
 
 ## Moha
 
-**Moha**, often translated as delusion. 
-
-We often invest our identity into things that are inherently temporary:
-- bodies that age
-- careers that change
-- relationships that evolve
-- reputations that rise and fall
-- possessions that eventually disappear
-
-The *Bhagavad Gita* identifies this confusion as Moha.
+**Moha** denotes delusion or deep misidentification. People routinely anchor their sense of self in conditions that are inherently temporary. Bodies age while careers shift and reputations rise and fall. Relationships evolve and material possessions eventually pass out of reach. The *Bhagavad Gita* identifies this confusion between the transient and the enduring as *Moha*.
 
 ## The Museum of Ice
 
-Imagine artists who spend their entire life carefully building a museum where every exhibit is carved from ice. They obsess over every sculpture. They define their worth by the size of the collection. They compare their museum with others. And then one day, the temperature rises. The sculptures begin to melt. The artist falls into despair. Yet the suffering is not occurring because the ice is melting. Ice is supposed to melt. The suffering comes from a category error. The artist treated something temporary as though it were permanent.
+Consider an artist who spends a lifetime building a museum where every exhibit is carved from ice. The artist obsesses over each sculpture, measures personal worth by the size of the collection and compares the gallery with rival exhibitions. One day the temperature rises and the sculptures begin to melt. Despair follows immediately. Yet melting is simply the nature of ice. Suffering arises from a category error because the artist treated an impermanent medium as a permanent monument.
 
-The *Bhagavad Gita* suggests that we often do something similar. We try to freeze moments. We try to preserve identities. We try to hold on to roles, achievements, and circumstances as though they were fixed. But life continues to move.
+Human beings make a similar mistake in everyday life. We attempt to freeze favourable seasons and preserve fixed identities. We cling to roles, achievements and circumstances as though change were an aberration instead of the law of *Prakriti*.
 
 ## Buddhi and Viveka
 
-The *Bhagavad Gita* teaches that Moha clouds the **Buddhi**, the higher faculty of understanding and discernment.
+The *Bhagavad Gita* teaches that *Moha* clouds **Buddhi**, the higher faculty of intellect and judgement. When *Buddhi* grows murky, we lose **Viveka** (discriminative clarity). Without *Viveka*, the mind can no longer distinguish the enduring from the temporary or separate the conscious Witness from the objects it perceives. What we truly are becomes tangled with what merely belongs to us for a season.
 
-When Buddhi becomes clouded, we lose **Viveka** — the ability to distinguish between:
-- the permanent and the temporary
-- the witness and the object
-- what we are and what merely belongs to us
-
-Under the influence of Moha, we stop seeing impermanence clearly.
-
-We begin to believe:
-
-> "If I hold on tightly enough, this moment can stay forever."
-
-Or:
-
-> "If I lose this, I will lose myself."
-
-The intellect becomes trapped in a fog. And inside that fog, attachment begins to feel like wisdom. We stop seeing the world as impermanent and start believing that if
-we just cling hard enough, we can freeze the frame of our lives forever.
+Under the haze of *Moha*, impermanence disappears from view. People convince themselves that holding on tightly enough will freeze a cherished moment or that losing a prized role will erase the self. Inside that cognitive fog, clinging begins to masquerade as prudence.
 
 ## Raga and Dvesha
 
-The *Bhagavad Gita* identifies two powerful forces that sustain this delusion:
+The *Bhagavad Gita* names two complementary forces that sustain this delusion.
 
 ### Raga
 
-**Raga** means attachment or compulsive attraction. It begins naturally enough. We experience something pleasant. We enjoy it. But then enjoyment quietly changes into ownership. Instead of appreciating the experience, we begin needing it.
-
-We say:
-
-> "I cannot be happy without this."
+**Raga** refers to compulsive attachment or craving. It starts innocently when we encounter something pleasant and enjoy it. Appreciation gradually hardens into a sense of ownership. Enjoyment turns into dependence until the mind insists that happiness is impossible without that particular object or circumstance.
 
 ### Dvesha
 
-**Dvesha** means aversion or compulsive avoidance. We encounter discomfort, loss, criticism, uncertainty, or pain. Instead of observing it, we become consumed by escaping it.
-
-We say:
-
-> "This must never happen again."
+**Dvesha** refers to compulsive aversion or avoidance. When discomfort or criticism arrives, the mind stops observing the difficulty calmly and becomes consumed by escaping it. Pain ceases to be a passing event and becomes an enemy that must never recur.
 
 ## Bondage
 
-Together, Raga and Dvesha create a subtle form of bondage.
-
-We become trapped in a constant cycle:
-- chasing what we want
-- avoiding what we fear
-- clinging to pleasure
-- resisting pain 
-
-When we experience Raga, we don't just enjoy a moment; we try to own it. When we experience Dvesha, we don't just observe pain; we become obsessed with running from it. This constant push and pull creates a state of Bondage. We become like the inmates in our previous discussion of the Panopticon, but instead of being watched by a guard, we are imprisoned by our own cravings. We cling to the fleeting because we have forgotten that we are the Witness who exists independently of the objects we hold.
+*Raga* and *Dvesha* together produce a quiet form of bondage. The mind oscillates endlessly between chasing pleasure and fleeing pain while clinging to favourable outcomes and resisting loss. *Raga* drives the urge to own a passing moment. *Dvesha* channels energy into outrunning discomfort. This relentless push and pull leaves us confined like the inmates in our earlier discussion of the Panopticon. No external guard keeps us locked inside because our own cravings and aversions hold the key. We cling to fleeting exhibits when we forget that we are the Witness who exists independently of every passing object.
 
 ## Learning
 
-The solution offered by the *Bhagavad Gita* is **non-attachment**. Non-attachment means enjoying the ice sculpture while fully accepting that it will melt. It means loving without ownership. Achieving without turning achievement into identity. When you realize that your security does not come from the exhibits of your life, but from the [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) who observes them, you stop trying to make the world stand still and start learning how to dance with the flow.
+The *Bhagavad Gita* prescribes **non-attachment** (*Vairagya*) as the counterweight to *Moha*. Non-attachment means appreciating the ice sculpture fully while accepting that it will melt. It invites us to love without demanding ownership and to strive for excellence without converting achievement into identity. Security rests in [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) instead of the changing exhibits of life. Recognising that truth allows us to stop demanding that the world stand still and move gracefully with change.
 
 ## Food for Thought
 
-> Look at the one thing in your life that you are most afraid of losing right now.
+> Consider the one thing in your life that you are most afraid of losing right now.
 >
-> Is your fear coming from the object itself, or from the fact that you have quietly made it a pillar of your identity? If that pillar were removed today, what part of you would remain untouched?
+> Does that fear come from the object itself or from having quietly turned it into a pillar of your identity? If that pillar vanished today, what part of you would remain untouched?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 3.34, on attachment (*Raga*) and aversion (*Dvesha*): [https://www.holy-bhagavad-gita.org/chapter/3/verse/34/](https://www.holy-bhagavad-gita.org/chapter/3/verse/34/)
-- Bhagavad Gita 2.52, on crossing the mire of delusion (*Moha*): [https://vivekavani.com/b2v52/](https://vivekavani.com/b2v52/)
+- [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 3.34 on Attachment and Aversion](https://www.holy-bhagavad-gita.org/chapter/3/verse/34/)
+- [Bhagavad Gita 2.52 on Crossing the Mire of Delusion](https://www.holy-bhagavad-gita.org/chapter/2/verse/52/)

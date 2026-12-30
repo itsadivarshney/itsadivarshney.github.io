@@ -8,73 +8,53 @@ description: "Difference between avoidance and disciplined restraint."
 
 <img src="/assets/img/philosophical_reflections_photos/3.jpeg" alt="photo for post 3" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> If “speaking the truth” is a higher discipline than simply “not lying,” where does silence fit in?
+> If speaking the truth is a higher discipline than simply refraining from lying, where does silence fit?
 {: .prompt-tip }
 
 ## Silence
 
-In the *Bhagavad Gita*, **Silence** or **Mauna** is not just “not talking.” It is a *discipline of the mind*.
+In the *Bhagavad Gita*, **Silence** or **Mauna** sits within the austerity of the mind (*manas-tapas*) rather than mere abstention from speech. Keeping quiet out of fear differs sharply from keeping quiet because we are filtering our words. One arises from *avoidance* while the other grows out of *awareness*. Intention determines whether silence operates as passive withdrawal or active discipline.
 
-There is a difference between staying silent because we are scared and staying silent because we are filtering. One comes from *avoidance* and the other comes from *awareness*. Depending on the intention behind, silence can either be passive or deeply active.
-
-There are 2 types of silence: Tamasic and Sattvic.
+Two distinct forms of silence illustrate this divide.
 
 ### Tamasic Silence
 
-**Tamasic Silence** is silence as avoidance.
+**Tamasic Silence** represents silence as avoidance. People hold back from fear, inertia or indifference. This mirrors the passive habit of merely withholding a lie. Such restraint rarely helps anyone else. It simply shields personal comfort from friction. Outwardly this quietness may appear calm while inward apprehension drives it.
 
-This is when we stay quiet because we are afraid, lazy, indifferent, or unwilling to engage. It is the passive version of “not telling a lie.”
-
-It does not necessarily help anyone. It simply protects us from discomfort. This kind of silence may look peaceful from the outside, but internally it can be driven by fear.
-
-We may tell ourselves:
-
-> “I am staying silent to keep the peace.”
-
-But sometimes the more honest version is:
-
-> “I am staying silent because I do not want to deal with the consequences.”
+We often tell ourselves that we are staying quiet to keep the peace. A more candid assessment frequently reveals a reluctance to confront uncomfortable consequences.
 
 ### Sattvic Silence
 
-**Sattvic Silence** is silence as discipline.
+**Sattvic Silence** represents silence as discipline. It reflects the deliberate choice to withhold speech until words meet the [3 filters](/posts/the-courage-of-honest-words/) taught in the *Bhagavad Gita* for austerity of speech:
 
-This is the active choice to remain quiet because our words cannot yet pass the [3 filters](/posts/the-courage-of-honest-words/):
 - non-agitating
 - truthful
 - beneficial
 
-If my truth is factually correct but I am saying it to be vengeful, then silence may be the more righteous choice. 
-
-If my words will cause more harm than good, then silence may not be a weakness but form of restraint.
-
-If I am speaking only because I want the relief of getting something off my chest, then I may still be attached to my own comfort.
+Factually accurate remarks delivered out of resentment make silence the steadier choice. Restraint carries genuine strength whenever speaking would inflict more harm than good. A rush to speak purely for the relief of unburdening oneself signals lingering attachment to personal comfort.
 
 ## Learning
 
-Sometimes we rush to "speak our truth" because we want the relief of getting it off our chest. That’s an attachment to our own comfort. 
+The impulse to voice "our truth" immediately often masks an attachment to emotional relief. Non-attachment governs speech just as strictly as physical action. Speaking through [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) means I refrain from talking merely to win an argument, secure validation or discharge frustration. I wait until words can embody [Priya-hitam](/posts/the-courage-of-honest-words/), uniting gentleness with genuine benefit.
 
-Acting without attachment does not only apply to physical action. It also applies to speech. To speak with [Authentic Action](/posts/the-power-of-stepping-back-into-authentic-action/) means I do not speak merely to be validated, to win, or to release my own frustration. I speak when the words can become [Priya-hitam](/posts/the-courage-of-honest-words/) — pleasing and beneficial in the deeper sense.
-
-Using [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/), I can pause and observe the motive behind my silence.
+Through [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) (*Sakshi Bhava*), I pause to inspect the motive beneath my quietness.
 
 > Is my silence protecting my reputation?
 >
-> Or is my silence protecting the situation until I can find a way to speak that actually helps?
+> Or is it protecting the situation until I can find a way to speak that genuinely helps?
 {: .prompt-tip }
 
-The same silence can come from different places. One version hides from responsibility and the other waits for clarity. The *Bhagavad Gita* reminds us that restraint is not always avoidance. Sometimes, restraint is the preparation required for truthful action.
+Outwardly identical silence can spring from opposite roots. One version hides from accountability while the other waits for clarity. In the *Bhagavad Gita*, disciplined restraint serves as essential preparation for truthful action.
 
 ## Food for Thought
 
-> Have you ever regretted speaking the “truth” too early?
+> Have you ever regretted speaking the "truth" too early?
 >
-> Was the urge to speak coming from a place of care or from the need to be heard?
+> Did the urge to speak come from care or from the need to be heard?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- Bhagavad Gita 17.15, on austerity of speech: [https://www.holy-bhagavad-gita.org/chapter/17/verse/15/](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)
-- Bhagavad Gita 17.16, on austerity of the mind and silence: [https://www.holy-bhagavad-gita.org/chapter/17/verse/16/](https://www.holy-bhagavad-gita.org/chapter/17/verse/16/)
+- [*Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [Bhagavad Gita 17.15 on Austerity of Speech](https://www.holy-bhagavad-gita.org/chapter/17/verse/15/)
+- [Bhagavad Gita 17.16 on Austerity of the Mind and Silence](https://www.holy-bhagavad-gita.org/chapter/17/verse/16/)

@@ -8,74 +8,70 @@ description: "A reflection on Nachiketa’s dialogue with Yama"
 
 <img src="/assets/img/philosophical_reflections_photos/40.jpeg" alt="photo for post 40" style="border-radius: 8px; display: block; margin: 15px auto 5px auto;">
 
-> If you must die to your ego to truly live then who is the “you” that survives the death?
+> If you must die to your ego in order to live fully, who is the "you" that survives that death?
 {: .prompt-tip }
 
 ## Story of Nachiketa
 
-The *Upanishads* tells the story of **Nachiketa**, a young boy who sees through the outer appearance of ritual and asks a question that most people spend their lives avoiding. His father, **Vajashravas**, performs a sacrifice and gives away cows as charity. On the surface, the act appears generous. However, the cows being given away are old, weak, and no longer useful. Nachiketa sees the problem clearly: a sacrifice that costs nothing is not true sacrifice, and giving away what has no real value to you is not genuine surrender.
+The *Katha Upanishad* tells the story of **Nachiketa**, a young boy who sees past the outward display of ritual and asks a question most people avoid throughout their lives. His father **Vajashravas** performs a grand sacrifice and gives away cattle as charity. On the surface the act looks generous, yet the cows being offered are old, frail and barren. Nachiketa spots the contradiction immediately. A sacrifice that costs nothing carries no real renunciation, and giving away what holds no value to you falls short of genuine surrender.
 
-Seeing this gap between outer ritual and inner sincerity, Nachiketa asks his father:
+Troubled by this gap between outward ritual and inner sincerity, Nachiketa asks his father a blunt question.
 
-> “To whom will you give me?”
+> "To whom will you give me?"
 
-After being asked repeatedly, his father replies in anger:
+His father eventually loses patience under repeated questioning and answers in anger.
 
-> “To Death, I give you.”
+> "To Death I give you."
 
-Unlike most of us, who spend our lives running from the thought of mortality, Nachiketa walked straight to the gates of Yama, the Lord of Death. 
+Most people spend their lives evading the thought of mortality. Nachiketa takes his father at his word and walks straight to the gates of Yama, the Lord of Death.
 
 ## At the House of Death
 
-When Nachiketa arrives, Yama is away. He waits for three nights without food, showing patience, discipline, and sincerity. When Yama returns, he recognizes the seriousness of Nachiketa's resolve and offers him three boons.
+When Nachiketa arrives, Yama is away. The boy waits at the threshold for three nights without food, displaying rare patience and resolve. When Yama returns he recognises the seriousness of his guest and offers him three boons.
 
-- For the first boon, Nachiketa asks that his father’s anger be calmed and that he be welcomed home with peace.
+- For the first boon Nachiketa asks that his father's anger subside and that he be welcomed home in peace.
+- For the second boon he asks to learn the sacred fire ritual that leads to heaven.
+- For the third boon he asks the question humanity tries hardest to evade.
 
-- For the second boon, he asks to learn the sacred fire ritual that leads to heaven.
-
-- For the third boon, he asks the question most people avoid:
-
-> “What happens after death?”
+> "What happens after death?"
 
 ## The Test
 
-Yama does not answer immediately. Instead, he tests Nachiketa’s readiness. He offers him wealth, long life, power, pleasure, and celestial enjoyments. In modern terms, Yama offers him the full package of worldly success: comfort, status, extended life, and every form of sensory delight. He gives Nachiketa the opportunity to turn away from the difficult question and choose a more pleasant path. However, Nachiketa refuses as he sees that all these pleasures are temporary. They may satisfy the senses for a while, but they cannot answer the question of death.
+Yama withholds the answer to test Nachiketa's readiness. He offers wealth, longevity, authority and every celestial pleasure. In contemporary terms Yama presents the complete promise of worldly success, combining comfort and status with extended sensory enjoyment. He invites Nachiketa to abandon the harder enquiry for an easier path. Nachiketa refuses because he sees that all sensory pleasures wear out with time. They satisfy the senses briefly while leaving the question of mortality untouched.
 
-Preya is what immediately attracts. It is comfortable, desirable, and easy to justify. Shreya is what ultimately liberates, even when it is difficult, demanding, or less attractive at first. Most of us spend our lives choosing Preya and calling it freedom while Nachiketa chooses Shreya.
+Here Yama draws the classic distinction between *Preyas* and *Shreyas*. *Preyas* denotes what attracts immediately because it feels comfortable and easy to justify. *Shreyas* denotes the lasting good that leads towards liberation even when it demands discipline at the outset. Most people spend their lives choosing *Preyas* while calling it freedom, whereas Nachiketa chooses *Shreyas*.
 
 ## The Self
 
-Yama then teaches Nachiketa the nature of the [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/), the true Self. The Witness Consciousness is not born and it does not die. It is not destroyed when the body is destroyed. It is deeper than the changing personality, deeper than the body, deeper than the mind, and deeper than the ego that says, “I am this limited person.” This is the heart of the teaching. The real secret is not merely that something continues after death. The deeper insight is that the true Self was never subject to death in the first place.
+Yama then instructs Nachiketa in the nature of the *Atman*, the [Witness Consciousness](/posts/the-power-of-stepping-back-into-authentic-action/) and true Self. The *Atman* is unborn and deathless, remaining untouched when the physical body perishes. It lies deeper than changing personality, mental activity and the ego that claims a limited individual identity. The core teaching goes beyond mere survival after bodily death. Its deeper claim is that the true Self never stood under the jurisdiction of death in the first place.
 
-The body changes. The mind changes. Emotions rise and fall. Roles, relationships, achievements, fears, and identities all appear and disappear. But the Witness Consciousness is the witnessing presence behind these changes. It is not another temporary object within experience; it is the deeper reality because of which experience is known. This is why death terrifies the ego but not the Self. The ego depends on time, form, memory, and identity. The Self does not.
+Body and mind shift continuously while emotions rise and subside. Roles, relationships, achievements and fears all appear and vanish in time. Witness Consciousness stands as the unchanging presence through which every transition is known. It exists as the foundational reality that makes experience possible rather than as one more passing object within experience. Death therefore terrifies the ego while leaving the Self unshaken. The ego depends on time, memory and form, whereas the Self depends on none of them.
 
 ## OM
 
-Yama also points Nachiketa towards [OM](/posts/tapping-into-the-universal-rhythm-of-om/). He teaches that OM is the goal declared by the Vedas and the supreme support for the seeker. OM is not merely a sound to be repeated. It is a sacred symbol that directs the mind toward **Brahman**, the Absolute Reality. To meditate on OM is to turn attention away from the temporary and towards the eternal. It gathers the mind, refines attention, and points beyond the restless surface of thought. In this way, OM becomes both a support and a doorway: a support for contemplation and a doorway into the recognition of what does not perish. Nachiketa’s question begins with death but Yama’s answer leads him toward that which is beyond death.
+Yama also directs Nachiketa towards [OM](/posts/tapping-into-the-universal-rhythm-of-om/), declaring it the supreme goal of the Vedas and the highest support for contemplation. Far more than a sound for mechanical repetition, OM serves as a sacred symbol orienting the mind towards **Brahman**, the Absolute Reality. Meditating on OM turns attention away from transient concerns and towards what endures. It gathers scattered thought and refines awareness beyond the restless surface of the mind. OM thus functions simultaneously as an anchor for contemplation and a doorway to recognising what does not perish. Nachiketa's enquiry begins with death, while Yama's answer leads him to what transcends death.
 
 ## The Real Victory
 
-Nachiketa’s victory is that he understood death correctly. He sees that death has power over what is temporary, but not over the true Self. The body may die, names and forms may pass away, and the ego may tremble before change, but the Witness Consciousness is not reduced to these passing conditions. This is why the dialogue with Death becomes a teaching about life. Yama does not merely explain what happens after death. He redirects Nachiketa toward the deeper question: *Who are you before death, during life, and beyond all changing appearances?* The ego fears death because the ego is temporary. The Self does not fear death because the Self is not dependent on time.
+Nachiketa's triumph lies in seeing death accurately. Death holds power over everything temporary while holding no dominion over the true Self. Bodies perish, names fade and the ego trembles before change, yet Witness Consciousness remains unreduced by passing conditions. That is why this ancient dialogue with Death becomes a practical manual for living. Yama redirects Nachiketa towards a sharper question about who we are before death, during life and beyond all shifting appearances. The ego dreads death because the ego belongs to time. The Self feels no fear because it stands outside time.
 
 ## Learning
 
-The secret is not simply that life continues after death. The deeper teaching is that the truest “You” was never born and never dies. Nachiketa teaches us that spiritual maturity begins when we stop being satisfied with pleasant distractions and begin asking what is ultimately real. So much of life is spent protecting the ego, decorating it, defending it, and fearing its loss. If what you are afraid to lose is changing, then it cannot be the Self. If it can be witnessed, then it is not the final Witness. If it comes and goes then it is not the deepest “You". To choose Shreya over Preya is to choose truth over comfort, depth over distraction, and liberation over temporary satisfaction. It is not always an easy choice, but it is the choice that turns life into a path of awakening.
+Spiritual maturity begins when pleasant distractions lose their hold and we start asking what is enduringly real. Much of human effort goes into defending and decorating the ego while fearing its collapse. Anything you fear losing is already changing and therefore cannot be the Self. Anything that can be witnessed belongs to the field of objects rather than to the final Witness. Choosing *Shreyas* over *Preyas* means favouring truth over comfort and lasting freedom over passing gratification. That choice demands resolve, yet it turns ordinary life into a path of awakening.
 
 ## Food for Thought
 
-> What is one thing your ego is afraid to lose because it believes losing it would mean losing “you”?
+> What is one thing your ego fears losing because it believes that loss would mean losing "you"?
 >
-> Is that thing truly the Self, or only another temporary form being witnessed?
+> Is that thing genuinely the Self, or only another temporary form being witnessed?
 >
-> What would change if you chose Shreya over Preya today?
+> What would change if you chose Shreyas over Preyas today?
 {: .prompt-tip }
 
 ## References
 
-- Co-written with support from [Microsoft Copilot Chat](https://copilot.cloud.microsoft/) and [Google Gemini](https://gemini.google.com/).
-- *Shrimad Bhagavad Gita Sachitra English*, Gita Press Gorakhpur: [https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- *Katha Upanishad*, story of Nachiketa, Yama, the three boons, and the question of death: [https://upanishads.org.in/stories/a-dialogue-with-the-god-of-death](https://upanishads.org.in/stories/a-dialogue-with-the-god-of-death)
-- *Katha Upanishad* 1.2.1–2, on Shreya, the good, and Preya, the pleasant: [https://hindutva.online/what-is-the-katha-upanishad-about-story-and-teachings/](https://hindutva.online/what-is-the-katha-upanishad-about-story-and-teachings/)
-- *Katha Upanishad* 1.2.15–17, on Om as the goal declared by the Vedas and the supreme support: [https://the-katha-upanishad.blogspot.com/2025/01/chapter-12-verses-15-17.html](https://the-katha-upanishad.blogspot.com/2025/01/chapter-12-verses-15-17.html)
-- *Katha Upanishad* 1.2.18, on the Atman as unborn, eternal, and not destroyed when the body is destroyed: [https://vivekavani.com/kau1c2v18/](https://vivekavani.com/kau1c2v18/)
-- Bhagavad Gita 2.20, which closely parallels the Katha Upanishad teaching on the unborn, deathless Self: [https://www.holy-bhagavad-gita.org/chapter/2/verse/20/](https://www.holy-bhagavad-gita.org/chapter/2/verse/20/)
+- [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
+- [A Dialogue with the God of Death (Upanishads.org.in)](https://upanishads.org.in/stories/a-dialogue-with-the-god-of-death)
+- [Katha Upanishad 1.2.1 with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/katha-upanishad-with-shankaras-commentary/d/doc115935.html)
+- [Katha Upanishad 1.2.15 with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/katha-upanishad-with-shankaras-commentary/d/doc115949.html)
+- [Bhagavad Gita 2.20 (Holy Bhagavad Gita)](https://www.holy-bhagavad-gita.org/chapter/2/verse/20/)
