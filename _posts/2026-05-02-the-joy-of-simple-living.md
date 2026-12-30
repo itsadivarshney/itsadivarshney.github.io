@@ -47,6 +47,6 @@ Simple living is an exercise in mental clarity. It marks a deliberate decision t
 ## References
 
 - [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- [Isha Upanishad Commentary on Enjoying Through Renunciation (Swami Krishnananda)](https://www.swami-krishnananda.org/isavasya/isa_eng.html)
+- [Isha Upanishad (Wikipedia)](https://en.wikipedia.org/wiki/Isha_Upanishad)
 - [Bhagavad Gita 5.10 on Acting Without Attachment Like a Lotus Leaf](https://www.holy-bhagavad-gita.org/chapter/5/verse/10/)
 - [Bhagavad Gita 2.71 on Peace Through Freedom from Possessiveness and Ego](https://www.holy-bhagavad-gita.org/chapter/2/verse/71/)

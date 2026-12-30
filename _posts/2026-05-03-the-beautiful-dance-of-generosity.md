@@ -56,4 +56,4 @@ Selfless service remains one of the most grounded methods for weakening egoic se
 - [Bhagavad Gita 6.29 on Seeing All Beings in the Divine](https://www.holy-bhagavad-gita.org/chapter/6/verse/29/)
 - [Bhagavad Gita 5.18 on Equal Vision Towards All Beings](https://www.holy-bhagavad-gita.org/chapter/5/verse/18/)
 - [Bhagavad Gita 3.30 on Offering Actions Free from Possessiveness](https://www.holy-bhagavad-gita.org/chapter/3/verse/30/)
-- [Isha Upanishad Commentary on Seeing the Self in All Beings (Swami Krishnananda)](https://www.swami-krishnananda.org/isavasya/isa_eng.html)
+- [Isha Upanishad (Wikipedia)](https://en.wikipedia.org/wiki/Isha_Upanishad)

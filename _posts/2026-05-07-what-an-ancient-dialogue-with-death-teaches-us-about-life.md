@@ -72,6 +72,6 @@ Spiritual maturity begins when pleasant distractions lose their hold and we star
 
 - [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
 - [A Dialogue with the God of Death (Upanishads.org.in)](https://upanishads.org.in/stories/a-dialogue-with-the-god-of-death)
-- [Katha Upanishad 1.2.1 with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/katha-upanishad-with-shankaras-commentary/d/doc115935.html)
-- [Katha Upanishad 1.2.15 with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/katha-upanishad-with-shankaras-commentary/d/doc115949.html)
+- [Katha Upanishad with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya)
+- [The Secret of the Katha Upanishad (Swami Krishnananda)](https://www.swami-krishnananda.org/katha_0.html)
 - [Bhagavad Gita 2.20 (Holy Bhagavad Gita)](https://www.holy-bhagavad-gita.org/chapter/2/verse/20/)

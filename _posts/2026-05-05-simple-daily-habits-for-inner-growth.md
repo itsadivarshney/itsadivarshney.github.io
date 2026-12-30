@@ -65,7 +65,7 @@ Inner growth rests on simple, repeated acts of discernment. The body and thought
 ## References
 
 - [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- [Kena Upanishad 1.1 with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/kena-upanishad-with-shankaras-commentary/d/doc114256.html)
+- [Kena Upanishad with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/kena-upanishad-shankara-bhashya)
 - [Bhagavad Gita 2.47 (Holy Bhagavad Gita)](https://www.holy-bhagavad-gita.org/chapter/2/verse/47/)
 - [Bhagavad Gita 3.27 (Holy Bhagavad Gita)](https://www.holy-bhagavad-gita.org/chapter/3/verse/27/)
 - [Bhagavad Gita Chapter 14 (Holy Bhagavad Gita)](https://www.holy-bhagavad-gita.org/chapter/14/)

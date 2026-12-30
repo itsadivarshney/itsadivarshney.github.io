@@ -68,5 +68,5 @@ Chanting OM is a discipline of return. It begins with sound, gathers a scattered
 
 - [Shrimad Bhagavad Gita Sachitra English, Gita Press Gorakhpur](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
 - [Bhagavad Gita 8.13 on Chanting Om and Remembering the Supreme](https://www.holy-bhagavad-gita.org/chapter/8/verse/13/)
-- [Swami Krishnananda on the Mandukya Upanishad](https://www.swami-krishnananda.org/mandukya/)
-- [Mandukya Upanishad, Wisdom Library](https://www.wisdomlib.org/hinduism/book/mandukya-upanishad)
+- [Swami Krishnananda on the Mandukya Upanishad](https://www.swami-krishnananda.org/mand_0.html)
+- [Mandukya Upanishad (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/the-mandukya-upanishad)

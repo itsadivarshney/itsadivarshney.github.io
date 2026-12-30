@@ -56,5 +56,5 @@ The *Brihadaranyaka Upanishad* codifies this enquiry through the classical negat
 
 ## References
 
-- [Kena Upanishad Section 1 Commentary on the Source Behind Mind and Senses (Swami Krishnananda)](https://www.swami-krishnananda.org/upanishads/kena_1.html)
+- [Kena Upanishad with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/kena-upanishad-shankara-bhashya)
 - [Brihadaranyaka Upanishad Chapter 2 Brahmana 3 on Neti Neti (Swami Krishnananda)](https://www.swami-krishnananda.org/brdup/brhad_II-03.html)

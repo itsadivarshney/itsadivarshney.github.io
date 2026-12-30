@@ -50,7 +50,7 @@ Spiritual clarity transforms how the everyday world is experienced. The dreamer 
 
 ## References
 
-- [Mandukya Upanishad Commentary (Swami Krishnananda)](https://www.swami-krishnananda.org/mandukya/mand_00.html)
+- [Mandukya Upanishad Commentary (Swami Krishnananda)](https://www.swami-krishnananda.org/mand/mand_intro.html)
 - [Chandogya Upanishad 6.4 (My Dharma Path)](https://mydharmapath.com/upanishads/chandogya/6-4)
 - [Chandogya Upanishad Chapter 6 on Sat and Name and Form (Vedanta Students)](https://vedantastudents.com/chandogya-upanishad-chapter-6/)
 - [The Rope and the Snake Analogy in Advaita Vedanta (Vedanta Loka)](https://vedantaloka.com/tales/rope-snake/)

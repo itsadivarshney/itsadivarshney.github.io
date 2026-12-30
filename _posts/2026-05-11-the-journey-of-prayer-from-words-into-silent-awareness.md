@@ -41,6 +41,6 @@ Rushing straight back into activity after a prayer or chant obscures an essentia
 ## References
 
 - [Shrimad Bhagavad Gita Sachitra English (Gita Press Gorakhpur)](https://gitapress.org/product/shrimad-bhagavad-gita-sachitra-with-english-translation-or-language-english-or-code-2283)
-- [Mandukya Upanishad with Gaudapada Karika and Shankara Bhashya (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/mandukya-upanishad-gaudapada-karika-and-shankara-bhashya)
-- [Katha Upanishad 1.2.15 with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/katha-upanishad-with-shankaras-commentary/d/doc115949.html)
+- [Mandukya Upanishad with Gaudapada Karika and Shankara Bhashya (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/mandukya-upanishad-karika-bhashya)
+- [Katha Upanishad with Shankara's Commentary (Wisdom Library)](https://www.wisdomlib.org/hinduism/book/katha-upanishad-shankara-bhashya)
 - [Bhagavad Gita 8.13 (Holy Bhagavad Gita)](https://www.holy-bhagavad-gita.org/chapter/8/verse/13/)
